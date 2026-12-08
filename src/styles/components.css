@@ -1,0 +1,700 @@
+/* ===== карточки ===== */
+.card {
+  margin-bottom: 16px;
+  padding: 18px 16px;
+  border: 1px solid var(--stroke);
+  border-radius: var(--radius);
+  background: var(--card);
+  box-shadow: var(--shadow);
+}
+
+.card > :last-child {
+  margin-bottom: 0;
+}
+
+.form-card > * + * {
+  margin-top: 16px;
+}
+
+.lbl {
+  margin: 0 0 8px 2px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  color: var(--muted);
+}
+
+.hint {
+  margin: 5px 2px 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.row2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+/* ===== поля ===== */
+input[type='text'],
+input[type='date'],
+input[type='time'] {
+  width: 100%;
+  height: 48px;
+  padding: 10px 14px;
+  border: 1.5px solid transparent;
+  border-radius: 15px;
+  outline: none;
+  background: var(--field);
+  font-size: 16px;
+  color: var(--text);
+  transition: border-color 0.15s, background 0.15s;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+input::placeholder {
+  color: var(--muted);
+}
+
+input[type='text']:focus,
+input[type='date']:focus,
+input[type='time']:focus {
+  border-color: var(--accent-2);
+  background: var(--card);
+}
+
+input[aria-invalid='true'] {
+  border-color: var(--red);
+}
+
+/* ===== откуда/куда и swap ===== */
+.route-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas:
+    'from swap'
+    'to swap';
+  column-gap: 8px;
+  row-gap: 16px;
+  align-items: start;
+}
+
+.route-field.from {
+  grid-area: from;
+}
+
+.route-field.to {
+  grid-area: to;
+}
+
+.swap {
+  grid-area: swap;
+  align-self: center;
+  display: grid;
+  place-items: center;
+  width: var(--tap);
+  height: var(--tap);
+  border: 1.5px solid var(--stroke);
+  border-radius: 14px;
+  background: var(--card);
+  color: var(--muted);
+  box-shadow: var(--shadow-sm);
+  transition: color 0.15s, border-color 0.15s, transform 0.15s;
+}
+
+.swap:hover {
+  color: var(--accent-text);
+  border-color: var(--accent-2);
+}
+
+.swap:active {
+  transform: scale(0.94);
+}
+
+.swap svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* ===== подсказки адресов ===== */
+.picker {
+  position: relative;
+}
+
+.picker-input {
+  padding-right: 42px !important;
+}
+
+.picker-spinner {
+  position: absolute;
+  top: 50%;
+  right: 14px;
+  width: 16px;
+  height: 16px;
+  margin-top: -8px;
+  border: 2px solid var(--stroke-strong);
+  border-top-color: var(--accent-text);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.suggest {
+  position: absolute;
+  z-index: 30;
+  top: calc(100% + 6px);
+  left: 0;
+  display: none;
+  width: max-content;
+  min-width: 100%;
+  max-width: min(560px, calc(100vw - 60px));
+  margin: 0;
+  padding: 6px;
+  max-height: 280px;
+  overflow-y: auto;
+  border: 1px solid var(--stroke);
+  border-radius: 18px;
+  background: var(--card);
+  box-shadow: var(--shadow);
+  list-style: none;
+}
+
+.suggest.open {
+  display: block;
+}
+
+.suggest li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 10px;
+  border-radius: 13px;
+  cursor: pointer;
+}
+
+.suggest li:hover,
+.suggest li.act {
+  background: var(--accent-soft);
+}
+
+.suggest-status {
+  padding: 12px 14px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.s-ico {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  background: var(--field);
+  color: var(--muted);
+}
+
+.s-ico svg {
+  width: 17px;
+  height: 17px;
+}
+
+.s-t {
+  min-width: 0;
+  flex: 1;
+}
+
+.s-name {
+  display: block;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.s-sub {
+  display: block;
+  font-size: 12px;
+  line-height: 1.3;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.s-dots {
+  display: flex;
+  flex: none;
+  gap: 3px;
+}
+
+.dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+
+.field-error {
+  margin: 6px 2px 0;
+  font-size: 12px;
+  color: var(--red-text);
+}
+
+/* ===== чипы и степперы ===== */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.chip {
+  padding: 9px 14px;
+  border: 1.5px solid transparent;
+  border-radius: 999px;
+  background: var(--field);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--text);
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.chip:hover {
+  background: var(--field-2);
+}
+
+.chip.on {
+  border-color: var(--accent-2);
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+
+.chip:active {
+  transform: scale(0.96);
+}
+
+.stepper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.stepper button {
+  flex: none;
+  width: var(--tap);
+  height: var(--tap);
+  border: none;
+  border-radius: 14px;
+  background: var(--field);
+  font-size: 20px;
+  font-weight: 600;
+  transition: background 0.15s, transform 0.15s;
+}
+
+.stepper button:hover {
+  background: var(--field-2);
+}
+
+.stepper button:active {
+  transform: scale(0.92);
+}
+
+.stepper .val {
+  flex: 1;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ===== последние маршруты ===== */
+.section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 2px;
+}
+
+.section-head .lbl {
+  margin-bottom: 8px;
+}
+
+.link-btn {
+  padding: 4px;
+  border: none;
+  background: none;
+  font-size: 13px;
+  color: var(--accent-text);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.recent-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 100%;
+  padding: 9px 13px;
+  border: 1.5px solid var(--stroke);
+  border-radius: 14px;
+  background: var(--card);
+  font-size: 13.5px;
+  text-align: left;
+}
+
+.recent-chip:hover {
+  border-color: var(--accent-2);
+  background: var(--accent-soft);
+}
+
+.recent-chip .rc-text {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.recent-chip .rc-meta {
+  flex: none;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* ===== результат ===== */
+.hero {
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 16px;
+  padding: 22px 20px 18px;
+  border-radius: 26px;
+  background: var(--accent);
+  color: #fff;
+  box-shadow: var(--shadow);
+}
+
+.hero .k {
+  margin-bottom: 2px;
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  opacity: 0.92;
+}
+
+.hero .t {
+  font-size: clamp(42px, 9vw, 58px);
+  font-weight: 700;
+  letter-spacing: -1.5px;
+  line-height: 1.05;
+  font-variant-numeric: tabular-nums;
+}
+
+.hero .d {
+  margin-top: 6px;
+  font-size: 14.5px;
+  font-weight: 500;
+  opacity: 0.95;
+}
+
+.hero.warn {
+  background: var(--red);
+  color: #fff;
+}
+
+.hero.idle {
+  border: 1.5px solid var(--stroke);
+  background: var(--card);
+  color: var(--text);
+  box-shadow: none;
+}
+
+.hero.idle .k {
+  color: var(--muted);
+}
+
+.hero.idle .t {
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.2px;
+  line-height: 1.35;
+}
+
+.hero.idle .d {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.specs {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.spec {
+  padding: 8px 12px;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.18);
+  font-size: 13.5px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.spec .sl {
+  font-weight: 500;
+  opacity: 0.82;
+}
+
+.spec b {
+  font-weight: 700;
+}
+
+/* ===== таймлайн ===== */
+.timeline {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.leg {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: start;
+  padding: 10px 0;
+  border-top: 1px solid var(--stroke);
+}
+
+.leg:first-child {
+  border-top: none;
+  padding-top: 0;
+}
+
+.leg:last-child {
+  padding-bottom: 0;
+}
+
+.leg-ico {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 11px;
+  background: var(--field);
+  color: var(--muted);
+}
+
+.leg-ico svg {
+  width: 18px;
+  height: 18px;
+}
+
+.leg.pedestrian .leg-ico {
+  background: var(--green-soft);
+  color: var(--green-text);
+}
+
+.leg.transit .leg-ico {
+  background: color-mix(in srgb, currentColor 12%, white);
+}
+
+.leg-body {
+  min-width: 0;
+  padding-top: 1px;
+}
+
+.leg-name {
+  display: block;
+  font-size: 14.5px;
+  font-weight: 600;
+}
+
+.leg-name .line-badge {
+  display: inline-block;
+  min-width: 20px;
+  margin-right: 4px;
+  padding: 1px 5px;
+  border-radius: 6px;
+  background: var(--line, var(--accent));
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.leg-sub {
+  display: block;
+  margin-top: 1px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+.leg-time {
+  padding-top: 2px;
+  font-size: 14px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.leg-time small {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 400;
+  color: var(--muted);
+  text-align: right;
+}
+
+/* ===== заметки и действия ===== */
+.notes-card {
+  border-color: color-mix(in srgb, var(--accent) 25%, transparent);
+  background: var(--accent-soft);
+}
+
+.notes-card .note {
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.notes-card .note + .note {
+  margin-top: 8px;
+}
+
+.notes-card .note strong {
+  font-variant-numeric: tabular-nums;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--tap);
+  padding: 10px 16px;
+  border: 1.5px solid var(--accent);
+  border-radius: 14px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.action:hover {
+  border-color: var(--accent-hover);
+  background: var(--accent-hover);
+}
+
+.action.secondary {
+  border-color: var(--stroke-strong);
+  background: var(--card);
+  color: var(--text);
+}
+
+.action.secondary:hover {
+  border-color: var(--accent-2);
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+
+/* ===== состояния ===== */
+.state-card {
+  padding: 22px 20px;
+  border-radius: var(--radius);
+  border: 1.5px solid var(--stroke);
+  background: var(--card);
+}
+
+.state-card .state-title {
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.state-card .state-text {
+  margin-top: 6px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.state-card.error {
+  border-color: color-mix(in srgb, var(--red) 35%, transparent);
+  background: var(--red-soft);
+}
+
+/* ===== карта ===== */
+.map {
+  height: 300px;
+  border-radius: 18px;
+  background: var(--field);
+}
+
+.map-failed {
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  color: var(--muted);
+  font-size: 14px;
+  text-align: center;
+}
+
+.result-col.is-busy {
+  opacity: 0.68;
+  transition: opacity 0.2s;
+}
+
+.loading-note {
+  margin-bottom: 12px;
+  padding: 10px 14px;
+  border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent);
+  border-radius: 14px;
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.map .leaflet-control-attribution {
+  font-size: 10px;
+}
+
+/* ===== адаптив ===== */
+@media (max-width: 520px) {
+  .card {
+    padding: 16px 14px;
+    border-radius: 20px;
+  }
+
+  .hero {
+    padding: 20px 18px 16px;
+    border-radius: 22px;
+  }
+
+  .map {
+    height: 240px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

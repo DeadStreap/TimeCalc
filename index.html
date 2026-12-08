@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FF7A1F">
+<meta name="description" content="Калькулятор времени: маршрут на общественном транспорте Санкт-Петербурга по расписанию, запас на задержки и время на сборы - покажет, во сколько вставать.">
+<title>Успею - во сколько вставать? (СПб)</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23FF7A1F'/%3E%3Cg stroke='%23fff' stroke-width='4.5' stroke-linecap='round'%3E%3Ccircle cx='32' cy='32' r='17' fill='none'/%3E%3Cpath d='M32 23v10l7 5' fill='none'/%3E%3C/g%3E%3C/svg%3E">
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7.5V12l3.2 2.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+
+  <symbol id="i-tram" viewBox="0 0 24 24"><rect x="5" y="6" width="14" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 12h14M9 6 7 3M15 6l2-3M8 19l-1.5 2.5M16 19l1.5 2.5M9 15.5h.01M15 15.5h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.5" fill="currentColor"/></symbol>
+</svg>
+
+<div class="app">
+  <header class="head">
+    <div class="logo" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3.2 2.2"/></svg>
+    </div>
+    <div class="head-t">
+      <h1>Успею</h1>
+      <p>во сколько вставать, чтобы всё успеть · Санкт-Петербург</p>
+    </div>
+  </header>
+
+  <div class="layout">
+    <div class="form-col">
+      <form class="card form-card" id="form" novalidate>
+        <div class="form-block">
+          <p class="lbl">Быть на месте к</p>
+          <div class="row2">
+            <input type="date" id="d-date" aria-label="Дата прибытия">
+            <input type="time" id="d-time" aria-label="Время прибытия" value="10:30">
+          </div>
+        </div>
+
+        <div class="route-fields">
+          <div class="route-field from">
+            <p class="lbl">Откуда</p>
+            <div class="field" id="f-from"></div>
+            <p class="hint">станция метро, вокзал, район или адрес</p>
+          </div>
+          <div class="route-field to">
+            <p class="lbl">Куда</p>
+            <div class="field" id="f-to"></div>
+            <p class="hint">например: «Технологический институт» или «Невский проспект, 20»</p>
+          </div>
+          <button type="button" class="swap" id="swap" aria-label="Поменять местами «Откуда» и «Куда»" title="Поменять местами">
+            <svg aria-hidden="true"><use href="#i-swap"/></svg>
+          </button>
+        </div>
+
+        <div class="form-block">
+          <p class="lbl">Сборы дома</p>
+          <div class="stepper" data-stepper="prep">
+            <button type="button" data-step="-5" aria-label="Меньше времени на сборы">−</button>
+            <output class="val" id="prep-val" aria-live="polite">45 мин</output>
+            <button type="button" data-step="5" aria-label="Больше времени на сборы">+</button>
+          </div>
+          <div class="chips" id="prep-chips"></div>
+          <p class="hint">душ, завтрак, одеться - сколько занимает по факту</p>
+        </div>
+
+        <div class="form-block">
+          <p class="lbl">Запас на задержки транспорта</p>
+          <div class="stepper" data-stepper="buffer">
+            <button type="button" data-step="-5" aria-label="Меньше запаса">−</button>
+            <output class="val" id="buf-val" aria-live="polite">15 мин</output>
+            <button type="button" data-step="5" aria-label="Больше запаса">+</button>
+          </div>
+          <div class="chips" id="buf-chips"></div>
+          <p class="hint">на случай, если автобус или метро задержатся</p>
+        </div>
+      </form>
+
+      <section class="card recent" id="recent" hidden>
+        <div class="section-head">
+          <p class="lbl">Последние маршруты</p>
+          <button type="button" class="link-btn" id="recent-clear">Очистить</button>
+        </div>
+        <div class="chips" id="recent-chips"></div>
+      </section>
+    </div>
+
+    <main class="result-col" id="result" aria-live="polite" aria-busy="false">
+      <div class="hero idle">
+        <p class="k">Пока пусто</p>
+        <p class="t">Выберите «Откуда» и «Куда» - покажу, во сколько вставать</p>
+        <p class="d">Например: быть к 10:30 · сборы 45 мин · запас 15 мин</p>
+      </div>
+    </main>
+  </div>
+
+  <footer class="foot">
+    <p>Данные: Портал общественного транспорта Санкт-Петербурга · Карта: OpenStreetMap · Время - Санкт-Петербург, маршруты по расписанию</p>
+  </footer>
+</div>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

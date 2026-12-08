@@ -1,0 +1,70 @@
+{
+ "success": true,
+ "result": [
+  {
+   "stages": [
+    {
+     "type": "walk",
+     "time": 377,
+     "distance": 449.84499999999997,
+     "path": [
+      {
+       "longitude": 30.310149928173036,
+       "latitude": 59.9299266887932
+      },
+      {
+       "longitude": 30.310305,
+       "latitude": 59.929669
+      },
+      {
+       "longitude": 30.30983,
+       "latitude": 59.929568700000004
+      },
+      {
+       "longitude": 30.309813700000003,
+       "latitude": 59.9294452
+      },
+      {
+       "longitude": 30.3103875,
+       "latitude": 59.929410700000005
+      },
+      {
+       "longitude": 30.310861300000003,
+       "latitude": 59.928902400000005
+      },
+      {
+       "longitude": 30.3121064,
+       "latitude": 59.9292383
+      },
+      {
+       "longitude": 30.3121784,
+       "latitude": 59.929293200000004
+      },
+      {
+       "longitude": 30.312308700000003,
+       "latitude": 59.929314600000005
+      },
+      {
+       "longitude": 30.311928,
+       "latitude": 59.929884
+      },
+      {
+       "longitude": 30.311780100000004,
+       "latitude": 59.930436300000004
+      },
+      {
+       "longitude": 30.31204092341587,
+       "latitude": 59.9304600146485
+      }
+     ]
+    }
+   ],
+   "sumTime": 377,
+   "startTime": "2026-12-08T10:00:00",
+   "endTime": "2026-12-08T10:06:17",
+   "sumDistance": 449.84499999999997,
+   "sumFare": 0,
+   "numTransfers": 0
+  }
+ ]
+}

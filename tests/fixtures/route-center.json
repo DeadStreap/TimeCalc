@@ -1,0 +1,4327 @@
+{
+ "success": true,
+ "result": [
+  {
+   "stages": [
+    {
+     "type": "walk",
+     "time": 362.189538232593,
+     "distance": 402.79600000000005,
+     "path": [
+      {
+       "longitude": 30.362314448961385,
+       "latitude": 59.9293837831115
+      },
+      {
+       "longitude": 30.361964800000003,
+       "latitude": 59.929360300000006
+      },
+      {
+       "longitude": 30.361133400000003,
+       "latitude": 59.929290400000006
+      },
+      {
+       "longitude": 30.360711600000002,
+       "latitude": 59.9296695
+      },
+      {
+       "longitude": 30.360407900000002,
+       "latitude": 59.929717700000005
+      },
+      {
+       "longitude": 30.359875300000002,
+       "latitude": 59.929802
+      },
+      {
+       "longitude": 30.360506,
+       "latitude": 59.930936
+      },
+      {
+       "longitude": 30.360476,
+       "latitude": 59.930991
+      },
+      {
+       "longitude": 30.360559700000003,
+       "latitude": 59.93116010000001
+      },
+      {
+       "longitude": 30.360682,
+       "latitude": 59.931281
+      },
+      {
+       "longitude": 30.360786,
+       "latitude": 59.931331
+      },
+      {
+       "longitude": 30.360856655809304,
+       "latitude": 59.93156619621805
+      }
+     ]
+    },
+    {
+     "type": "pathwaytransfer",
+     "time": 20.810461767407013,
+     "distance": 27.677914150651326,
+     "path": [
+      {
+       "longitude": 30.36085188,
+       "latitude": 59.93155715
+      },
+      {
+       "longitude": 30.36049783,
+       "latitude": 59.93158896
+      },
+      {
+       "longitude": 30.360443,
+       "latitude": 59.931526
+      }
+     ]
+    },
+    {
+     "routeID": "1",
+     "routeNumber": "1",
+     "type": "subway",
+     "time": 1440,
+     "distance": 11644.881907623132,
+     "stops": [
+      {
+       "stopID": "100111",
+       "stopName": "Пл. Восстания",
+       "stopLongitude": 30.360443,
+       "stopLatitude": 59.931526
+      },
+      {
+       "stopID": "100110",
+       "stopName": "Владимирская",
+       "stopLongitude": 30.348316,
+       "stopLatitude": 59.927346
+      },
+      {
+       "stopID": "100109",
+       "stopName": "Пушкинская",
+       "stopLongitude": 30.330009,
+       "stopLatitude": 59.920596
+      },
+      {
+       "stopID": "100209",
+       "stopName": "Технологический институт-1",
+       "stopLongitude": 30.318429,
+       "stopLatitude": 59.916334
+      },
+      {
+       "stopID": "100108",
+       "stopName": "Балтийская",
+       "stopLongitude": 30.299687,
+       "stopLatitude": 59.907166
+      },
+      {
+       "stopID": "100107",
+       "stopName": "Нарвская",
+       "stopLongitude": 30.274904,
+       "stopLatitude": 59.901105
+      },
+      {
+       "stopID": "100106",
+       "stopName": "Кировский завод",
+       "stopLongitude": 30.261948,
+       "stopLatitude": 59.879622
+      },
+      {
+       "stopID": "100105",
+       "stopName": "Автово",
+       "stopLongitude": 30.261325,
+       "stopLatitude": 59.867265
+      },
+      {
+       "stopID": "100103",
+       "stopName": "Ленинский пр.",
+       "stopLongitude": 30.26839077,
+       "stopLatitude": 59.85064073
+      }
+     ],
+     "path": [
+      {
+       "longitude": 30.360443,
+       "latitude": 59.931526
+      },
+      {
+       "longitude": 30.348316,
+       "latitude": 59.927346
+      },
+      {
+       "longitude": 30.330009,
+       "latitude": 59.920596
+      },
+      {
+       "longitude": 30.330009,
+       "latitude": 59.920596
+      },
+      {
+       "longitude": 30.318429,
+       "latitude": 59.916334
+      },
+      {
+       "longitude": 30.299687,
+       "latitude": 59.907166
+      },
+      {
+       "longitude": 30.299687,
+       "latitude": 59.907166
+      },
+      {
+       "longitude": 30.274904,
+       "latitude": 59.901105
+      },
+      {
+       "longitude": 30.261948,
+       "latitude": 59.879622
+      },
+      {
+       "longitude": 30.261948,
+       "latitude": 59.879622
+      },
+      {
+       "longitude": 30.261325,
+       "latitude": 59.867265
+      },
+      {
+       "longitude": 30.268391,
+       "latitude": 59.850641
+      }
+     ]
+    },
+    {
+     "type": "transfer",
+     "time": 369,
+     "waitTime": 156,
+     "distance": 290.10103593244247,
+     "path": [
+      {
+       "longitude": 30.26839077,
+       "latitude": 59.85064073
+      },
+      {
+       "longitude": 30.26838541,
+       "latitude": 59.85163144
+      },
+      {
+       "longitude": 30.26704431,
+       "latitude": 59.85204687
+      },
+      {
+       "longitude": 30.2670446549905,
+       "latitude": 59.85205458217219
+      },
+      {
+       "longitude": 30.266919,
+       "latitude": 59.852056
+      },
+      {
+       "longitude": 30.2668092,
+       "latitude": 59.852160000000005
+      },
+      {
+       "longitude": 30.266128300000002,
+       "latitude": 59.852088
+      },
+      {
+       "longitude": 30.2660784,
+       "latitude": 59.85206960000001
+      },
+      {
+       "longitude": 30.266024100000003,
+       "latitude": 59.8520496
+      },
+      {
+       "longitude": 30.26579334107713,
+       "latitude": 59.852050735651886
+      },
+      {
+       "longitude": 30.265597633016576,
+       "latitude": 59.85205169880523
+      },
+      {
+       "longitude": 30.265596,
+       "latitude": 59.851968
+      }
+     ]
+    },
+    {
+     "routeID": "4537",
+     "routeNumber": "32",
+     "type": "trolley",
+     "time": 300,
+     "distance": 1437.788891337513,
+     "stops": [
+      {
+       "stopID": "36207",
+       "stopName": "Ст. метро \"Ленинский проспект\"",
+       "stopLongitude": 30.265596,
+       "stopLatitude": 59.851968
+      },
+      {
+       "stopID": "15684",
+       "stopName": "Ленинский пр., угол ул. Зины Портновой",
+       "stopLongitude": 30.255289,
+       "stopLatitude": 59.851994
+      },
+      {
+       "stopID": "15690",
+       "stopName": "Соломахинский проезд",
+       "stopLongitude": 30.246653,
+       "stopLatitude": 59.852002
+      },
+      {
+       "stopID": "15692",
+       "stopName": "Кронштадтская пл.",
+       "stopLongitude": 30.240434,
+       "stopLatitude": 59.852037
+      }
+     ],
+     "path": [
+      {
+       "longitude": 30.265596,
+       "latitude": 59.851968
+      },
+      {
+       "longitude": 30.261915,
+       "latitude": 59.851931
+      },
+      {
+       "longitude": 30.25632,
+       "latitude": 59.851941
+      },
+      {
+       "longitude": 30.255675,
+       "latitude": 59.851942
+      },
+      {
+       "longitude": 30.255289,
+       "latitude": 59.851942
+      },
+      {
+       "longitude": 30.255284,
+       "latitude": 59.851943
+      },
+      {
+       "longitude": 30.247799,
+       "latitude": 59.851955
+      },
+      {
+       "longitude": 30.247081,
+       "latitude": 59.851957
+      },
+      {
+       "longitude": 30.246653,
+       "latitude": 59.852002
+      },
+      {
+       "longitude": 30.246644,
+       "latitude": 59.851958
+      },
+      {
+       "longitude": 30.240713,
+       "latitude": 59.851969
+      },
+      {
+       "longitude": 30.240434,
+       "latitude": 59.852037
+      }
+     ]
+    },
+    {
+     "type": "walk",
+     "time": 327,
+     "distance": 404.822,
+     "path": [
+      {
+       "longitude": 30.240434,
+       "latitude": 59.852037
+      },
+      {
+       "longitude": 30.240434658548903,
+       "latitude": 59.852073559598836
+      },
+      {
+       "longitude": 30.239282900000003,
+       "latitude": 59.85203430000001
+      },
+      {
+       "longitude": 30.239282300000003,
+       "latitude": 59.851973300000004
+      },
+      {
+       "longitude": 30.2392824,
+       "latitude": 59.8518595
+      },
+      {
+       "longitude": 30.238778,
+       "latitude": 59.851787
+      },
+      {
+       "longitude": 30.238538000000002,
+       "latitude": 59.851595200000006
+      },
+      {
+       "longitude": 30.237982000000002,
+       "latitude": 59.851330600000004
+      },
+      {
+       "longitude": 30.237825800000003,
+       "latitude": 59.85127490000001
+      },
+      {
+       "longitude": 30.2377536,
+       "latitude": 59.851248700000006
+      },
+      {
+       "longitude": 30.239560200000003,
+       "latitude": 59.850029500000005
+      },
+      {
+       "longitude": 30.239767824915173,
+       "latitude": 59.84990349194963
+      }
+     ]
+    }
+   ],
+   "sumTime": 2975,
+   "startTime": "2026-12-08T10:01:52",
+   "endTime": "2026-12-08T10:51:27",
+   "sumDistance": 14208.067749043737,
+   "sumFare": 0,
+   "numTransfers": 1
+  },
+  {
+   "stages": [
+    {
+     "type": "walk",
+     "time": 362.189538232593,
+     "distance": 402.79600000000005,
+     "path": [
+      {
+       "longitude": 30.362314448961385,
+       "latitude": 59.9293837831115
+      },
+      {
+       "longitude": 30.361964800000003,
+       "latitude": 59.929360300000006
+      },
+      {
+       "longitude": 30.361133400000003,
+       "latitude": 59.929290400000006
+      },
+      {
+       "longitude": 30.360711600000002,
+       "latitude": 59.9296695
+      },
+      {
+       "longitude": 30.360407900000002,
+       "latitude": 59.929717700000005
+      },
+      {
+       "longitude": 30.359875300000002,
+       "latitude": 59.929802
+      },
+      {
+       "longitude": 30.360506,
+       "latitude": 59.930936
+      },
+      {
+       "longitude": 30.360476,
+       "latitude": 59.930991
+      },
+      {
+       "longitude": 30.360559700000003,
+       "latitude": 59.93116010000001
+      },
+      {
+       "longitude": 30.360682,
+       "latitude": 59.931281
+      },
+      {
+       "longitude": 30.360786,
+       "latitude": 59.931331
+      },
+      {
+       "longitude": 30.360856655809304,
+       "latitude": 59.93156619621805
+      }
+     ]
+    },
+    {
+     "type": "pathwaytransfer",
+     "time": 20.810461767407013,
+     "distance": 27.677914150651326,
+     "path": [
+      {
+       "longitude": 30.36085188,
+       "latitude": 59.93155715
+      },
+      {
+       "longitude": 30.36049783,
+       "latitude": 59.93158896
+      },
+      {
+       "longitude": 30.360443,
+       "latitude": 59.931526
+      }
+     ]
+    },
+    {
+     "routeID": "1",
+     "routeNumber": "1",
+     "type": "subway",
+     "time": 1080,
+     "distance": 8380.263894193653,
+     "stops": [
+      {
+       "stopID": "100111",
+       "stopName": "Пл. Восстания",
+       "stopLongitude": 30.360443,
+       "stopLatitude": 59.931526
+      },
+      {
+       "stopID": "100110",
+       "stopName": "Владимирская",
+       "stopLongitude": 30.348316,
+       "stopLatitude": 59.927346
+      },
+      {
+       "stopID": "100109",
+       "stopName": "Пушкинская",
+       "stopLongitude": 30.330009,
+       "stopLatitude": 59.920596
+      },
+      {
+       "stopID": "100209",
+       "stopName": "Технологический институт-1",
+       "stopLongitude": 30.318429,
+       "stopLatitude": 59.916334
+      },
+      {
+       "stopID": "100108",
+       "stopName": "Балтийская",
+       "stopLongitude": 30.299687,
+       "stopLatitude": 59.907166
+      },
+      {
+       "stopID": "100107",
+       "stopName": "Нарвская",
+       "stopLongitude": 30.274904,
+       "stopLatitude": 59.901105
+      },
+      {
+       "stopID": "100106",
+       "stopName": "Кировский завод",
+       "stopLongitude": 30.261948,
+       "stopLatitude": 59.879622
+      }
+     ],
+     "path": [
+      {
+       "longitude": 30.360443,
+       "latitude": 59.931526
+      },
+      {
+       "longitude": 30.348316,
+       "latitude": 59.927346
+      },
+      {
+       "longitude": 30.348316,
+       "latitude": 59.927346
+      },
+      {
+       "longitude": 30.330009,
+       "latitude": 59.920596
+      },
+      {
+       "longitude": 30.330009,
+       "latitude": 59.920596
+      },
+      {
+       "longitude": 30.318429,
+       "latitude": 59.916334
+      },
+      {
+       "longitude": 30.318429,
+       "latitude": 59.916334
+      },
+      {
+       "longitude": 30.299687,
+       "latitude": 59.907166
+      },
+      {
+       "longitude": 30.299687,
+       "latitude": 59.907166
+      },
+      {
+       "longitude": 30.274904,
+       "latitude": 59.901105
+      },
+      {
+       "longitude": 30.274904,
+       "latitude": 59.901105
+      },
+      {
+       "longitude": 30.261948,
+       "latitude": 59.879622
+      }
+     ]
+    },
+    {
+     "type": "transfer",
+     "time": 301,
+     "waitTime": 224,
+     "distance": 352.67692292307567,
+     "path": [
+      {
+       "longitude": 30.261948,
+       "latitude": 59.879622
+      },
+      {
+       "longitude": 30.26179254,
+       "latitude": 59.87974259
+      },
+      {
+       "longitude": 30.261734200000003,
+       "latitude": 59.879732800000006
+      },
+      {
+       "longitude": 30.261635,
+       "latitude": 59.87965
+      },
+      {
+       "longitude": 30.261486400000003,
+       "latitude": 59.8796861
+      },
+      {
+       "longitude": 30.261295800000003,
+       "latitude": 59.879596400000004
+      },
+      {
+       "longitude": 30.2607795,
+       "latitude": 59.878931200000004
+      },
+      {
+       "longitude": 30.260013800000003,
+       "latitude": 59.878165100000004
+      },
+      {
+       "longitude": 30.259566000000003,
+       "latitude": 59.8777356
+      },
+      {
+       "longitude": 30.259631000000002,
+       "latitude": 59.877664900000006
+      },
+      {
+       "longitude": 30.2595707,
+       "latitude": 59.8772717
+      },
+      {
+       "longitude": 30.259586,
+       "latitude": 59.877233
+      }
+     ]
+    },
+    {
+     "routeID": "1123",
+     "routeNumber": "36",
+     "type": "tram",
+     "time": 720,
+     "distance": 3942.921450184173,
+     "stops": [
+      {
+       "stopID": "16614",
+       "stopName": "Комсомольская пл.",
+       "stopLongitude": 30.259586,
+       "stopLatitude": 59.877233
+      },
+      {
+       "stopID": "16620",
+       "stopName": "Корабельная ул.",
+       "stopLongitude": 30.25433,
+       "stopLatitude": 59.87685
+      },
+      {
+       "stopID": "16624",
+       "stopName": "Ул. Зенитчиков",
+       "stopLongitude": 30.255947,
+       "stopLatitude": 59.871636
+      },
+      {
+       "stopID": "35629",
+       "stopName": "Ст. метро \"Автово\"",
+       "stopLongitude": 30.256891,
+       "stopLatitude": 59.868471
+      },
+      {
+       "stopID": "16633",
+       "stopName": "Трамвайный пр.",
+       "stopLongitude": 30.252501,
+       "stopLatitude": 59.858608
+      },
+      {
+       "stopID": "16637",
+       "stopName": "Соломахинский проезд",
+       "stopLongitude": 30.24277,
+       "stopLatitude": 59.85428
+      },
+      {
+       "stopID": "16640",
+       "stopName": "Кронштадтская пл.",
+       "stopLongitude": 30.234098,
+       "stopLatitude": 59.850881
+      }
+     ],
+     "path": [
+      {
+       "longitude": 30.259569,
+       "latitude": 59.877217
+      },
+      {
+       "longitude": 30.255407,
+       "latitude": 59.878073
+      },
+      {
+       "longitude": 30.254352,
+       "latitude": 59.876849
+      },
+      {
+       "longitude": 30.254273,
+       "latitude": 59.874594
+      },
+      {
+       "longitude": 30.255985,
+       "latitude": 59.871639
+      },
+      {
+       "longitude": 30.256891,
+       "latitude": 59.868471
+      },
+      {
+       "longitude": 30.257847,
+       "latitude": 59.864524
+      },
+      {
+       "longitude": 30.25632,
+       "latitude": 59.860567
+      },
+      {
+       "longitude": 30.252884,
+       "latitude": 59.85872
+      },
+      {
+       "longitude": 30.245581,
+       "latitude": 59.855427
+      },
+      {
+       "longitude": 30.238941,
+       "latitude": 59.852812
+      },
+      {
+       "longitude": 30.234144,
+       "latitude": 59.850859
+      }
+     ]
+    },
+    {
+     "type": "walk",
+     "time": 333,
+     "distance": 416.554,
+     "path": [
+      {
+       "longitude": 30.234098,
+       "latitude": 59.850881
+      },
+      {
+       "longitude": 30.2350253,
+       "latitude": 59.851258200000004
+      },
+      {
+       "longitude": 30.23505,
+       "latitude": 59.851243
+      },
+      {
+       "longitude": 30.2351096,
+       "latitude": 59.85120680000001
+      },
+      {
+       "longitude": 30.235157,
+       "latitude": 59.851178000000004
+      },
+      {
+       "longitude": 30.235293000000002,
+       "latitude": 59.8510952
+      },
+      {
+       "longitude": 30.235332200000002,
+       "latitude": 59.8510713
+      },
+      {
+       "longitude": 30.235653,
+       "latitude": 59.851166
+      },
+      {
+       "longitude": 30.236449,
+       "latitude": 59.851167
+      },
+      {
+       "longitude": 30.237519,
+       "latitude": 59.851234
+      },
+      {
+       "longitude": 30.237628400000002,
+       "latitude": 59.8512034
+      },
+      {
+       "longitude": 30.239767824915173,
+       "latitude": 59.84990349194963
+      }
+     ]
+    }
+   ],
+   "sumTime": 3041,
+   "startTime": "2026-12-08T10:01:52",
+   "endTime": "2026-12-08T10:52:33",
+   "sumDistance": 13522.890181451552,
+   "sumFare": 0,
+   "numTransfers": 1
+  },
+  {
+   "stages": [
+    {
+     "type": "walk",
+     "time": 362.189538232593,
+     "distance": 402.79600000000005,
+     "path": [
+      {
+       "longitude": 30.362314448961385,
+       "latitude": 59.9293837831115
+      },
+      {
+       "longitude": 30.361964800000003,
+       "latitude": 59.929360300000006
+      },
+      {
+       "longitude": 30.361133400000003,
+       "latitude": 59.929290400000006
+      },
+      {
+       "longitude": 30.360711600000002,
+       "latitude": 59.9296695
+      },
+      {
+       "longitude": 30.360407900000002,
+       "latitude": 59.929717700000005
+      },
+      {
+       "longitude": 30.359875300000002,
+       "latitude": 59.929802
+      },
+      {
+       "longitude": 30.360506,
+       "latitude": 59.930936
+      },
+      {
+       "longitude": 30.360476,
+       "latitude": 59.930991
+      },
+      {
+       "longitude": 30.360559700000003,
+       "latitude": 59.93116010000001
+      },
+      {
+       "longitude": 30.360682,
+       "latitude": 59.931281
+      },
+      {
+       "longitude": 30.360786,
+       "latitude": 59.931331
+      },
+      {
+       "longitude": 30.360856655809304,
+       "latitude": 59.93156619621805
+      }
+     ]
+    },
+    {
+     "type": "pathwaytransfer",
+     "time": 20.810461767407013,
+     "distance": 27.677914150651326,
+     "path": [
+      {
+       "longitude": 30.36085188,
+       "latitude": 59.93155715
+      },
+      {
+       "longitude": 30.36049783,
+       "latitude": 59.93158896
+      },
+      {
+       "longitude": 30.360443,
+       "latitude": 59.931526
+      }
+     ]
+    },
+    {
+     "routeID": "1",
+     "routeNumber": "1",
+     "type": "subway",
+     "time": 1620,
+     "distance": 12976.008029516635,
+     "stops": [
+      {
+       "stopID": "100111",
+       "stopName": "Пл. Восстания",
+       "stopLongitude": 30.360443,
+       "stopLatitude": 59.931526
+      },
+      {
+       "stopID": "100110",
+       "stopName": "Владимирская",
+       "stopLongitude": 30.348316,
+       "stopLatitude": 59.927346
+      },
+      {
+       "stopID": "100109",
+       "stopName": "Пушкинская",
+       "stopLongitude": 30.330009,
+       "stopLatitude": 59.920596
+      },
+      {
+       "stopID": "100209",
+       "stopName": "Технологический институт-1",
+       "stopLongitude": 30.318429,
+       "stopLatitude": 59.916334
+      },
+      {
+       "stopID": "100108",
+       "stopName": "Балтийская",
+       "stopLongitude": 30.299687,
+       "stopLatitude": 59.907166
+      },
+      {
+       "stopID": "100107",
+       "stopName": "Нарвская",
+       "stopLongitude": 30.274904,
+       "stopLatitude": 59.901105
+      },
+      {
+       "stopID": "100106",
+       "stopName": "Кировский завод",
+       "stopLongitude": 30.261948,
+       "stopLatitude": 59.879622
+      },
+      {
+       "stopID": "100105",
+       "stopName": "Автово",
+       "stopLongitude": 30.261325,
+       "stopLatitude": 59.867265
+      },
+      {
+       "stopID": "100103",
+       "stopName": "Ленинский пр.",
+       "stopLongitude": 30.26839077,
+       "stopLatitude": 59.85064073
+      },
+      {
+       "stopID": "100101",
+       "stopName": "Пр. Ветеранов",
+       "stopLongitude": 30.25201857,
+       "stopLatitude": 59.84194211
+      }
+     ],
+     "path": [
+      {
+       "longitude": 30.360443,
+       "latitude": 59.931526
+      },
+      {
+       "longitude": 30.348316,
+       "latitude": 59.927346
+      },
+      {
+       "longitude": 30.330009,
+       "latitude": 59.920596
+      },
+      {
+       "longitude": 30.318429,
+       "latitude": 59.916334
+      },
+      {
+       "longitude": 30.318429,
+       "latitude": 59.916334
+      },
+      {
+       "longitude": 30.299687,
+       "latitude": 59.907166
+      },
+      {
+       "longitude": 30.274904,
+       "latitude": 59.901105
+      },
+      {
+       "longitude": 30.261948,
+       "latitude": 59.879622
+      },
+      {
+       "longitude": 30.261948,
+       "latitude": 59.879622
+      },
+      {
+       "longitude": 30.261325,
+       "latitude": 59.867265
+      },
+      {
+       "longitude": 30.268391,
+       "latitude": 59.850641
+      },
+      {
+       "longitude": 30.252019,
+       "latitude": 59.841942
+      }
+     ]
+    },
+    {
+     "type": "pathwaytransfer",
+     "time": 103.3445448344411,
+     "distance": 137.44824462980665,
+     "path": [
+      {
+       "longitude": 30.25201857,
+       "latitude": 59.84194211
+      },
+      {
+       "longitude": 30.25016248,
+       "latitude": 59.84200136
+      },
+      {
+       "longitude": 30.24986207,
+       "latitude": 59.84226265
+      }
+     ]
+    },
+    {
+     "type": "walk",
+     "time": 989.6554551655589,
+     "distance": 1146.721,
+     "path": [
+      {
+       "longitude": 30.249864172275995,
+       "latitude": 59.84226742530267
+      },
+      {
+       "longitude": 30.24966513080734,
+       "latitude": 59.84228637914998
+      },
+      {
+       "longitude": 30.2482021,
+       "latitude": 59.8425135
+      },
+      {
+       "longitude": 30.248349400000002,
+       "latitude": 59.8428642
+      },
+      {
+       "longitude": 30.248515,
+       "latitude": 59.843023
+      },
+      {
+       "longitude": 30.248502700000003,
+       "latitude": 59.8437435
+      },
+      {
+       "longitude": 30.248816,
+       "latitude": 59.8441757
+      },
+      {
+       "longitude": 30.2485588,
+       "latitude": 59.844323
+      },
+      {
+       "longitude": 30.248514900000004,
+       "latitude": 59.84495510000001
+      },
+      {
+       "longitude": 30.245978100000002,
+       "latitude": 59.846286500000005
+      },
+      {
+       "longitude": 30.243044800000003,
+       "latitude": 59.84793500000001
+      },
+      {
+       "longitude": 30.239767824915173,
+       "latitude": 59.84990349194963
+      }
+     ]
+    }
+   ],
+   "sumTime": 3096,
+   "startTime": "2026-12-08T10:01:52",
+   "endTime": "2026-12-08T10:53:28",
+   "sumDistance": 14690.651188297092,
+   "sumFare": 0,
+   "numTransfers": 0
+  },
+  {
+   "stages": [
+    {
+     "type": "walk",
+     "time": 362.189538232593,
+     "distance": 402.79600000000005,
+     "path": [
+      {
+       "longitude": 30.362314448961385,
+       "latitude": 59.9293837831115
+      },
+      {
+       "longitude": 30.361964800000003,
+       "latitude": 59.929360300000006
+      },
+      {
+       "longitude": 30.361133400000003,
+       "latitude": 59.929290400000006
+      },
+      {
+       "longitude": 30.360711600000002,
+       "latitude": 59.9296695
+      },
+      {
+       "longitude": 30.360407900000002,
+       "latitude": 59.929717700000005
+      },
+      {
+       "longitude": 30.359875300000002,
+       "latitude": 59.929802
+      },
+      {
+       "longitude": 30.360506,
+       "latitude": 59.930936
+      },
+      {
+       "longitude": 30.360476,
+       "latitude": 59.930991
+      },
+      {
+       "longitude": 30.360559700000003,
+       "latitude": 59.93116010000001
+      },
+      {
+       "longitude": 30.360682,
+       "latitude": 59.931281
+      },
+      {
+       "longitude": 30.360786,
+       "latitude": 59.931331
+      },
+      {
+       "longitude": 30.360856655809304,
+       "latitude": 59.93156619621805
+      }
+     ]
+    },
+    {
+     "type": "pathwaytransfer",
+     "time": 20.810461767407013,
+     "distance": 27.677914150651326,
+     "path": [
+      {
+       "longitude": 30.36085188,
+       "latitude": 59.93155715
+      },
+      {
+       "longitude": 30.36049783,
+       "latitude": 59.93158896
+      },
+      {
+       "longitude": 30.360443,
+       "latitude": 59.931526
+      }
+     ]
+    },
+    {
+     "routeID": "1",
+     "routeNumber": "1",
+     "type": "subway",
+     "time": 1260,
+     "distance": 9754.741608622622,
+     "stops": [
+      {
+       "stopID": "100111",
+       "stopName": "Пл. Восстания",
+       "stopLongitude": 30.360443,
+       "stopLatitude": 59.931526
+      },
+      {
+       "stopID": "100110",
+       "stopName": "Владимирская",
+       "stopLongitude": 30.348316,
+       "stopLatitude": 59.927346
+      },
+      {
+       "stopID": "100109",
+       "stopName": "Пушкинская",
+       "stopLongitude": 30.330009,
+       "stopLatitude": 59.920596
+      },
+      {
+       "stopID": "100209",
+       "stopName": "Технологический институт-1",
+       "stopLongitude": 30.318429,
+       "stopLatitude": 59.916334
+      },
+      {
+       "stopID": "100108",
+       "stopName": "Балтийская",
+       "stopLongitude": 30.299687,
+       "stopLatitude": 59.907166
+      },
+      {
+       "stopID": "100107",
+       "stopName": "Нарвская",
+       "stopLongitude": 30.274904,
+       "stopLatitude": 59.901105
+      },
+      {
+       "stopID": "100106",
+       "stopName": "Кировский завод",
+       "stopLongitude": 30.261948,
+       "stopLatitude": 59.879622
+      },
+      {
+       "stopID": "100105",
+       "stopName": "Автово",
+       "stopLongitude": 30.261325,
+       "stopLatitude": 59.867265
+      }
+     ],
+     "path": [
+      {
+       "longitude": 30.360443,
+       "latitude": 59.931526
+      },
+      {
+       "longitude": 30.348316,
+       "latitude": 59.927346
+      },
+      {
+       "longitude": 30.348316,
+       "latitude": 59.927346
+      },
+      {
+       "longitude": 30.330009,
+       "latitude": 59.920596
+      },
+      {
+       "longitude": 30.318429,
+       "latitude": 59.916334
+      },
+      {
+       "longitude": 30.318429,
+       "latitude": 59.916334
+      },
+      {
+       "longitude": 30.299687,
+       "latitude": 59.907166
+      },
+      {
+       "longitude": 30.299687,
+       "latitude": 59.907166
+      },
+      {
+       "longitude": 30.274904,
+       "latitude": 59.901105
+      },
+      {
+       "longitude": 30.261948,
+       "latitude": 59.879622
+      },
+      {
+       "longitude": 30.261948,
+       "latitude": 59.879622
+      },
+      {
+       "longitude": 30.261325,
+       "latitude": 59.867265
+      }
+     ]
+    },
+    {
+     "type": "transfer",
+     "time": 408,
+     "waitTime": 132,
+     "distance": 457.1418084081945,
+     "path": [
+      {
+       "longitude": 30.261325,
+       "latitude": 59.867265
+      },
+      {
+       "longitude": 30.26115195206518,
+       "latitude": 59.86729063825105
+      },
+      {
+       "longitude": 30.260987500000002,
+       "latitude": 59.8675653
+      },
+      {
+       "longitude": 30.260781400000003,
+       "latitude": 59.867774700000005
+      },
+      {
+       "longitude": 30.26029,
+       "latitude": 59.867473
+      },
+      {
+       "longitude": 30.260147200000002,
+       "latitude": 59.867724900000006
+      },
+      {
+       "longitude": 30.259454100000003,
+       "latitude": 59.867725400000005
+      },
+      {
+       "longitude": 30.259381,
+       "latitude": 59.867995
+      },
+      {
+       "longitude": 30.2588447,
+       "latitude": 59.868421700000006
+      },
+      {
+       "longitude": 30.2579257,
+       "latitude": 59.86866860000001
+      },
+      {
+       "longitude": 30.257107200000004,
+       "latitude": 59.868589500000006
+      },
+      {
+       "longitude": 30.256891,
+       "latitude": 59.868471
+      }
+     ]
+    },
+    {
+     "routeID": "1136",
+     "routeNumber": "52",
+     "type": "tram",
+     "time": 420,
+     "distance": 2565.802918455815,
+     "stops": [
+      {
+       "stopID": "35629",
+       "stopName": "Ст. метро \"Автово\"",
+       "stopLongitude": 30.256891,
+       "stopLatitude": 59.868471
+      },
+      {
+       "stopID": "16633",
+       "stopName": "Трамвайный пр.",
+       "stopLongitude": 30.252501,
+       "stopLatitude": 59.858608
+      },
+      {
+       "stopID": "16637",
+       "stopName": "Соломахинский проезд",
+       "stopLongitude": 30.24277,
+       "stopLatitude": 59.85428
+      },
+      {
+       "stopID": "16640",
+       "stopName": "Кронштадтская пл.",
+       "stopLongitude": 30.234098,
+       "stopLatitude": 59.850881
+      }
+     ],
+     "path": [
+      {
+       "longitude": 30.256927,
+       "latitude": 59.868481
+      },
+      {
+       "longitude": 30.257237,
+       "latitude": 59.867377
+      },
+      {
+       "longitude": 30.257882,
+       "latitude": 59.864751
+      },
+      {
+       "longitude": 30.2574,
+       "latitude": 59.861926
+      },
+      {
+       "longitude": 30.256153,
+       "latitude": 59.860465
+      },
+      {
+       "longitude": 30.254723,
+       "latitude": 59.859685
+      },
+      {
+       "longitude": 30.252547,
+       "latitude": 59.858566
+      },
+      {
+       "longitude": 30.25218,
+       "latitude": 59.85839
+      },
+      {
+       "longitude": 30.243743,
+       "latitude": 59.854603
+      },
+      {
+       "longitude": 30.242818,
+       "latitude": 59.854247
+      },
+      {
+       "longitude": 30.237959,
+       "latitude": 59.852442
+      },
+      {
+       "longitude": 30.23415,
+       "latitude": 59.850862
+      }
+     ]
+    },
+    {
+     "type": "walk",
+     "time": 333,
+     "distance": 416.554,
+     "path": [
+      {
+       "longitude": 30.234098,
+       "latitude": 59.850881
+      },
+      {
+       "longitude": 30.2350253,
+       "latitude": 59.851258200000004
+      },
+      {
+       "longitude": 30.23505,
+       "latitude": 59.851243
+      },
+      {
+       "longitude": 30.2351096,
+       "latitude": 59.85120680000001
+      },
+      {
+       "longitude": 30.235157,
+       "latitude": 59.851178000000004
+      },
+      {
+       "longitude": 30.235293000000002,
+       "latitude": 59.8510952
+      },
+      {
+       "longitude": 30.235332200000002,
+       "latitude": 59.8510713
+      },
+      {
+       "longitude": 30.235653,
+       "latitude": 59.851166
+      },
+      {
+       "longitude": 30.236449,
+       "latitude": 59.851167
+      },
+      {
+       "longitude": 30.237519,
+       "latitude": 59.851234
+      },
+      {
+       "longitude": 30.237628400000002,
+       "latitude": 59.8512034
+      },
+      {
+       "longitude": 30.239767824915173,
+       "latitude": 59.84990349194963
+      }
+     ]
+    }
+   ],
+   "sumTime": 2936,
+   "startTime": "2026-12-08T10:05:37",
+   "endTime": "2026-12-08T10:54:33",
+   "sumDistance": 13624.714249637282,
+   "sumFare": 0,
+   "numTransfers": 1
+  },
+  {
+   "stages": [
+    {
+     "type": "walk",
+     "time": 362.189538232593,
+     "distance": 402.79600000000005,
+     "path": [
+      {
+       "longitude": 30.362314448961385,
+       "latitude": 59.9293837831115
+      },
+      {
+       "longitude": 30.361964800000003,
+       "latitude": 59.929360300000006
+      },
+      {
+       "longitude": 30.361133400000003,
+       "latitude": 59.929290400000006
+      },
+      {
+       "longitude": 30.360711600000002,
+       "latitude": 59.9296695
+      },
+      {
+       "longitude": 30.360407900000002,
+       "latitude": 59.929717700000005
+      },
+      {
+       "longitude": 30.359875300000002,
+       "latitude": 59.929802
+      },
+      {
+       "longitude": 30.360506,
+       "latitude": 59.930936
+      },
+      {
+       "longitude": 30.360476,
+       "latitude": 59.930991
+      },
+      {
+       "longitude": 30.360559700000003,
+       "latitude": 59.93116010000001
+      },
+      {
+       "longitude": 30.360682,
+       "latitude": 59.931281
+      },
+      {
+       "longitude": 30.360786,
+       "latitude": 59.931331
+      },
+      {
+       "longitude": 30.360856655809304,
+       "latitude": 59.93156619621805
+      }
+     ]
+    },
+    {
+     "type": "pathwaytransfer",
+     "time": 20.810461767407013,
+     "distance": 27.677914150651326,
+     "path": [
+      {
+       "longitude": 30.36085188,
+       "latitude": 59.93155715
+      },
+      {
+       "longitude": 30.36049783,
+       "latitude": 59.93158896
+      },
+      {
+       "longitude": 30.360443,
+       "latitude": 59.931526
+      }
+     ]
+    },
+    {
+     "routeID": "1",
+     "routeNumber": "1",
+     "type": "subway",
+     "time": 1260,
+     "distance": 9754.741608622622,
+     "stops": [
+      {
+       "stopID": "100111",
+       "stopName": "Пл. Восстания",
+       "stopLongitude": 30.360443,
+       "stopLatitude": 59.931526
+      },
+      {
+       "stopID": "100110",
+       "stopName": "Владимирская",
+       "stopLongitude": 30.348316,
+       "stopLatitude": 59.927346
+      },
+      {
+       "stopID": "100109",
+       "stopName": "Пушкинская",
+       "stopLongitude": 30.330009,
+       "stopLatitude": 59.920596
+      },
+      {
+       "stopID": "100209",
+       "stopName": "Технологический институт-1",
+       "stopLongitude": 30.318429,
+       "stopLatitude": 59.916334
+      },
+      {
+       "stopID": "100108",
+       "stopName": "Балтийская",
+       "stopLongitude": 30.299687,
+       "stopLatitude": 59.907166
+      },
+      {
+       "stopID": "100107",
+       "stopName": "Нарвская",
+       "stopLongitude": 30.274904,
+       "stopLatitude": 59.901105
+      },
+      {
+       "stopID": "100106",
+       "stopName": "Кировский завод",
+       "stopLongitude": 30.261948,
+       "stopLatitude": 59.879622
+      },
+      {
+       "stopID": "100105",
+       "stopName": "Автово",
+       "stopLongitude": 30.261325,
+       "stopLatitude": 59.867265
+      }
+     ],
+     "path": [
+      {
+       "longitude": 30.360443,
+       "latitude": 59.931526
+      },
+      {
+       "longitude": 30.348316,
+       "latitude": 59.927346
+      },
+      {
+       "longitude": 30.348316,
+       "latitude": 59.927346
+      },
+      {
+       "longitude": 30.330009,
+       "latitude": 59.920596
+      },
+      {
+       "longitude": 30.318429,
+       "latitude": 59.916334
+      },
+      {
+       "longitude": 30.318429,
+       "latitude": 59.916334
+      },
+      {
+       "longitude": 30.299687,
+       "latitude": 59.907166
+      },
+      {
+       "longitude": 30.299687,
+       "latitude": 59.907166
+      },
+      {
+       "longitude": 30.274904,
+       "latitude": 59.901105
+      },
+      {
+       "longitude": 30.261948,
+       "latitude": 59.879622
+      },
+      {
+       "longitude": 30.261948,
+       "latitude": 59.879622
+      },
+      {
+       "longitude": 30.261325,
+       "latitude": 59.867265
+      }
+     ]
+    },
+    {
+     "type": "transfer",
+     "time": 260,
+     "waitTime": 70,
+     "distance": 220.13180840819447,
+     "path": [
+      {
+       "longitude": 30.261325,
+       "latitude": 59.867265
+      },
+      {
+       "longitude": 30.26115417,
+       "latitude": 59.86728445
+      },
+      {
+       "longitude": 30.26115195206518,
+       "latitude": 59.86729063825105
+      },
+      {
+       "longitude": 30.261002700000002,
+       "latitude": 59.867277200000004
+      },
+      {
+       "longitude": 30.260987500000002,
+       "latitude": 59.8675653
+      },
+      {
+       "longitude": 30.2608342,
+       "latitude": 59.8676089
+      },
+      {
+       "longitude": 30.260781400000003,
+       "latitude": 59.867774700000005
+      },
+      {
+       "longitude": 30.260210200000003,
+       "latitude": 59.8677299
+      },
+      {
+       "longitude": 30.2601583,
+       "latitude": 59.86789640000001
+      },
+      {
+       "longitude": 30.259900400000003,
+       "latitude": 59.8679283
+      },
+      {
+       "longitude": 30.25979672962212,
+       "latitude": 59.86826596397903
+      },
+      {
+       "longitude": 30.259929,
+       "latitude": 59.868433
+      }
+     ]
+    },
+    {
+     "routeID": "8709",
+     "routeNumber": "204Э",
+     "type": "bus",
+     "time": 300,
+     "distance": 2582.3279105957313,
+     "stops": [
+      {
+       "stopID": "36558",
+       "stopName": "СТ. МЕТРО \"АВТОВО\"",
+       "stopLongitude": 30.259929,
+       "stopLatitude": 59.868433
+      },
+      {
+       "stopID": "1620",
+       "stopName": "КРОНШТАДТСКАЯ ПЛОЩАДЬ",
+       "stopLongitude": 30.234888,
+       "stopLatitude": 59.851086
+      }
+     ],
+     "path": [
+      {
+       "longitude": 30.259929,
+       "latitude": 59.868433
+      },
+      {
+       "longitude": 30.260916,
+       "latitude": 59.865791
+      },
+      {
+       "longitude": 30.261088,
+       "latitude": 59.864986
+      },
+      {
+       "longitude": 30.261008,
+       "latitude": 59.864134
+      },
+      {
+       "longitude": 30.260479,
+       "latitude": 59.863118
+      },
+      {
+       "longitude": 30.258768,
+       "latitude": 59.861697
+      },
+      {
+       "longitude": 30.254387,
+       "latitude": 59.859326
+      },
+      {
+       "longitude": 30.249191,
+       "latitude": 59.856796
+      },
+      {
+       "longitude": 30.242908,
+       "latitude": 59.854157
+      },
+      {
+       "longitude": 30.239839,
+       "latitude": 59.853026
+      },
+      {
+       "longitude": 30.23807,
+       "latitude": 59.852338
+      },
+      {
+       "longitude": 30.234972,
+       "latitude": 59.851048
+      }
+     ]
+    },
+    {
+     "type": "walk",
+     "time": 288,
+     "distance": 358.882,
+     "path": [
+      {
+       "longitude": 30.234888,
+       "latitude": 59.851086
+      },
+      {
+       "longitude": 30.234877367067984,
+       "latitude": 59.85109260299631
+      },
+      {
+       "longitude": 30.235157,
+       "latitude": 59.851178000000004
+      },
+      {
+       "longitude": 30.235208500000002,
+       "latitude": 59.85114660000001
+      },
+      {
+       "longitude": 30.235293000000002,
+       "latitude": 59.8510952
+      },
+      {
+       "longitude": 30.235367200000002,
+       "latitude": 59.851049700000004
+      },
+      {
+       "longitude": 30.235653,
+       "latitude": 59.851166
+      },
+      {
+       "longitude": 30.236449,
+       "latitude": 59.851167
+      },
+      {
+       "longitude": 30.2368783,
+       "latitude": 59.851192100000006
+      },
+      {
+       "longitude": 30.237519,
+       "latitude": 59.851234
+      },
+      {
+       "longitude": 30.239560200000003,
+       "latitude": 59.850029500000005
+      },
+      {
+       "longitude": 30.239767824915173,
+       "latitude": 59.84990349194963
+      }
+     ]
+    }
+   ],
+   "sumTime": 2561,
+   "startTime": "2026-12-08T10:13:07",
+   "endTime": "2026-12-08T10:55:48",
+   "sumDistance": 13346.557241777198,
+   "sumFare": 0,
+   "numTransfers": 1
+  },
+  {
+   "stages": [
+    {
+     "type": "walk",
+     "time": 362.189538232593,
+     "distance": 402.79600000000005,
+     "path": [
+      {
+       "longitude": 30.362314448961385,
+       "latitude": 59.9293837831115
+      },
+      {
+       "longitude": 30.361964800000003,
+       "latitude": 59.929360300000006
+      },
+      {
+       "longitude": 30.361133400000003,
+       "latitude": 59.929290400000006
+      },
+      {
+       "longitude": 30.360711600000002,
+       "latitude": 59.9296695
+      },
+      {
+       "longitude": 30.360407900000002,
+       "latitude": 59.929717700000005
+      },
+      {
+       "longitude": 30.359875300000002,
+       "latitude": 59.929802
+      },
+      {
+       "longitude": 30.360506,
+       "latitude": 59.930936
+      },
+      {
+       "longitude": 30.360476,
+       "latitude": 59.930991
+      },
+      {
+       "longitude": 30.360559700000003,
+       "latitude": 59.93116010000001
+      },
+      {
+       "longitude": 30.360682,
+       "latitude": 59.931281
+      },
+      {
+       "longitude": 30.360786,
+       "latitude": 59.931331
+      },
+      {
+       "longitude": 30.360856655809304,
+       "latitude": 59.93156619621805
+      }
+     ]
+    },
+    {
+     "type": "pathwaytransfer",
+     "time": 20.810461767407013,
+     "distance": 27.677914150651326,
+     "path": [
+      {
+       "longitude": 30.36085188,
+       "latitude": 59.93155715
+      },
+      {
+       "longitude": 30.36049783,
+       "latitude": 59.93158896
+      },
+      {
+       "longitude": 30.360443,
+       "latitude": 59.931526
+      }
+     ]
+    },
+    {
+     "routeID": "1",
+     "routeNumber": "1",
+     "type": "subway",
+     "time": 1260,
+     "distance": 9754.741608622622,
+     "stops": [
+      {
+       "stopID": "100111",
+       "stopName": "Пл. Восстания",
+       "stopLongitude": 30.360443,
+       "stopLatitude": 59.931526
+      },
+      {
+       "stopID": "100110",
+       "stopName": "Владимирская",
+       "stopLongitude": 30.348316,
+       "stopLatitude": 59.927346
+      },
+      {
+       "stopID": "100109",
+       "stopName": "Пушкинская",
+       "stopLongitude": 30.330009,
+       "stopLatitude": 59.920596
+      },
+      {
+       "stopID": "100209",
+       "stopName": "Технологический институт-1",
+       "stopLongitude": 30.318429,
+       "stopLatitude": 59.916334
+      },
+      {
+       "stopID": "100108",
+       "stopName": "Балтийская",
+       "stopLongitude": 30.299687,
+       "stopLatitude": 59.907166
+      },
+      {
+       "stopID": "100107",
+       "stopName": "Нарвская",
+       "stopLongitude": 30.274904,
+       "stopLatitude": 59.901105
+      },
+      {
+       "stopID": "100106",
+       "stopName": "Кировский завод",
+       "stopLongitude": 30.261948,
+       "stopLatitude": 59.879622
+      },
+      {
+       "stopID": "100105",
+       "stopName": "Автово",
+       "stopLongitude": 30.261325,
+       "stopLatitude": 59.867265
+      }
+     ],
+     "path": [
+      {
+       "longitude": 30.360443,
+       "latitude": 59.931526
+      },
+      {
+       "longitude": 30.348316,
+       "latitude": 59.927346
+      },
+      {
+       "longitude": 30.348316,
+       "latitude": 59.927346
+      },
+      {
+       "longitude": 30.330009,
+       "latitude": 59.920596
+      },
+      {
+       "longitude": 30.318429,
+       "latitude": 59.916334
+      },
+      {
+       "longitude": 30.318429,
+       "latitude": 59.916334
+      },
+      {
+       "longitude": 30.299687,
+       "latitude": 59.907166
+      },
+      {
+       "longitude": 30.299687,
+       "latitude": 59.907166
+      },
+      {
+       "longitude": 30.274904,
+       "latitude": 59.901105
+      },
+      {
+       "longitude": 30.261948,
+       "latitude": 59.879622
+      },
+      {
+       "longitude": 30.261948,
+       "latitude": 59.879622
+      },
+      {
+       "longitude": 30.261325,
+       "latitude": 59.867265
+      }
+     ]
+    },
+    {
+     "type": "transfer",
+     "time": 305,
+     "waitTime": 160,
+     "distance": 279.9878084081945,
+     "path": [
+      {
+       "longitude": 30.261325,
+       "latitude": 59.867265
+      },
+      {
+       "longitude": 30.26115417,
+       "latitude": 59.86728445
+      },
+      {
+       "longitude": 30.261131600000002,
+       "latitude": 59.867288800000004
+      },
+      {
+       "longitude": 30.260987500000002,
+       "latitude": 59.8675653
+      },
+      {
+       "longitude": 30.2608342,
+       "latitude": 59.8676089
+      },
+      {
+       "longitude": 30.26066946305332,
+       "latitude": 59.86776592063163
+      },
+      {
+       "longitude": 30.260210200000003,
+       "latitude": 59.8677299
+      },
+      {
+       "longitude": 30.260142,
+       "latitude": 59.867947
+      },
+      {
+       "longitude": 30.25979672962212,
+       "latitude": 59.86826596397903
+      },
+      {
+       "longitude": 30.259712242257756,
+       "latitude": 59.86854114711437
+      },
+      {
+       "longitude": 30.2596184,
+       "latitude": 59.86884680000001
+      },
+      {
+       "longitude": 30.259891,
+       "latitude": 59.868812
+      }
+     ]
+    },
+    {
+     "routeID": "1332",
+     "routeNumber": "484",
+     "type": "bus",
+     "time": 360,
+     "distance": 2662.1140072168355,
+     "stops": [
+      {
+       "stopID": "36556",
+       "stopName": "СТ. МЕТРО \"АВТОВО\"",
+       "stopLongitude": 30.259891,
+       "stopLatitude": 59.868812
+      },
+      {
+       "stopID": "14709",
+       "stopName": "ТРАМВАЙНЫЙ ПР.",
+       "stopLongitude": 30.252925,
+       "stopLatitude": 59.858663
+      },
+      {
+       "stopID": "14691",
+       "stopName": "СОЛОМАХИНСКИЙ ПРОЕЗД",
+       "stopLongitude": 30.242372,
+       "stopLatitude": 59.854014
+      },
+      {
+       "stopID": "1620",
+       "stopName": "КРОНШТАДТСКАЯ ПЛОЩАДЬ",
+       "stopLongitude": 30.234888,
+       "stopLatitude": 59.851086
+      }
+     ],
+     "path": [
+      {
+       "longitude": 30.26002,
+       "latitude": 59.868842
+      },
+      {
+       "longitude": 30.260845,
+       "latitude": 59.866057
+      },
+      {
+       "longitude": 30.261088,
+       "latitude": 59.864986
+      },
+      {
+       "longitude": 30.260942,
+       "latitude": 59.863908
+      },
+      {
+       "longitude": 30.260121,
+       "latitude": 59.862725
+      },
+      {
+       "longitude": 30.258062,
+       "latitude": 59.86127
+      },
+      {
+       "longitude": 30.253245,
+       "latitude": 59.85873
+      },
+      {
+       "longitude": 30.249436,
+       "latitude": 59.856886
+      },
+      {
+       "longitude": 30.242372,
+       "latitude": 59.854014
+      },
+      {
+       "longitude": 30.23945,
+       "latitude": 59.852874
+      },
+      {
+       "longitude": 30.235588,
+       "latitude": 59.851308
+      },
+      {
+       "longitude": 30.234888,
+       "latitude": 59.851086
+      }
+     ]
+    },
+    {
+     "type": "walk",
+     "time": 288,
+     "distance": 358.882,
+     "path": [
+      {
+       "longitude": 30.234888,
+       "latitude": 59.851086
+      },
+      {
+       "longitude": 30.234877367067984,
+       "latitude": 59.85109260299631
+      },
+      {
+       "longitude": 30.235157,
+       "latitude": 59.851178000000004
+      },
+      {
+       "longitude": 30.235208500000002,
+       "latitude": 59.85114660000001
+      },
+      {
+       "longitude": 30.235293000000002,
+       "latitude": 59.8510952
+      },
+      {
+       "longitude": 30.235367200000002,
+       "latitude": 59.851049700000004
+      },
+      {
+       "longitude": 30.235653,
+       "latitude": 59.851166
+      },
+      {
+       "longitude": 30.236449,
+       "latitude": 59.851167
+      },
+      {
+       "longitude": 30.2368783,
+       "latitude": 59.851192100000006
+      },
+      {
+       "longitude": 30.237519,
+       "latitude": 59.851234
+      },
+      {
+       "longitude": 30.239560200000003,
+       "latitude": 59.850029500000005
+      },
+      {
+       "longitude": 30.239767824915173,
+       "latitude": 59.84990349194963
+      }
+     ]
+    }
+   ],
+   "sumTime": 2756,
+   "startTime": "2026-12-08T10:16:52",
+   "endTime": "2026-12-08T11:02:48",
+   "sumDistance": 13486.199338398303,
+   "sumFare": 0,
+   "numTransfers": 1
+  },
+  {
+   "stages": [
+    {
+     "type": "walk",
+     "time": 362.189538232593,
+     "distance": 402.79600000000005,
+     "path": [
+      {
+       "longitude": 30.362314448961385,
+       "latitude": 59.9293837831115
+      },
+      {
+       "longitude": 30.361964800000003,
+       "latitude": 59.929360300000006
+      },
+      {
+       "longitude": 30.361133400000003,
+       "latitude": 59.929290400000006
+      },
+      {
+       "longitude": 30.360711600000002,
+       "latitude": 59.9296695
+      },
+      {
+       "longitude": 30.360407900000002,
+       "latitude": 59.929717700000005
+      },
+      {
+       "longitude": 30.359875300000002,
+       "latitude": 59.929802
+      },
+      {
+       "longitude": 30.360506,
+       "latitude": 59.930936
+      },
+      {
+       "longitude": 30.360476,
+       "latitude": 59.930991
+      },
+      {
+       "longitude": 30.360559700000003,
+       "latitude": 59.93116010000001
+      },
+      {
+       "longitude": 30.360682,
+       "latitude": 59.931281
+      },
+      {
+       "longitude": 30.360786,
+       "latitude": 59.931331
+      },
+      {
+       "longitude": 30.360856655809304,
+       "latitude": 59.93156619621805
+      }
+     ]
+    },
+    {
+     "type": "pathwaytransfer",
+     "time": 20.810461767407013,
+     "distance": 27.677914150651326,
+     "path": [
+      {
+       "longitude": 30.36085188,
+       "latitude": 59.93155715
+      },
+      {
+       "longitude": 30.36049783,
+       "latitude": 59.93158896
+      },
+      {
+       "longitude": 30.360443,
+       "latitude": 59.931526
+      }
+     ]
+    },
+    {
+     "routeID": "1",
+     "routeNumber": "1",
+     "type": "subway",
+     "time": 1260,
+     "distance": 9754.741608622622,
+     "stops": [
+      {
+       "stopID": "100111",
+       "stopName": "Пл. Восстания",
+       "stopLongitude": 30.360443,
+       "stopLatitude": 59.931526
+      },
+      {
+       "stopID": "100110",
+       "stopName": "Владимирская",
+       "stopLongitude": 30.348316,
+       "stopLatitude": 59.927346
+      },
+      {
+       "stopID": "100109",
+       "stopName": "Пушкинская",
+       "stopLongitude": 30.330009,
+       "stopLatitude": 59.920596
+      },
+      {
+       "stopID": "100209",
+       "stopName": "Технологический институт-1",
+       "stopLongitude": 30.318429,
+       "stopLatitude": 59.916334
+      },
+      {
+       "stopID": "100108",
+       "stopName": "Балтийская",
+       "stopLongitude": 30.299687,
+       "stopLatitude": 59.907166
+      },
+      {
+       "stopID": "100107",
+       "stopName": "Нарвская",
+       "stopLongitude": 30.274904,
+       "stopLatitude": 59.901105
+      },
+      {
+       "stopID": "100106",
+       "stopName": "Кировский завод",
+       "stopLongitude": 30.261948,
+       "stopLatitude": 59.879622
+      },
+      {
+       "stopID": "100105",
+       "stopName": "Автово",
+       "stopLongitude": 30.261325,
+       "stopLatitude": 59.867265
+      }
+     ],
+     "path": [
+      {
+       "longitude": 30.360443,
+       "latitude": 59.931526
+      },
+      {
+       "longitude": 30.348316,
+       "latitude": 59.927346
+      },
+      {
+       "longitude": 30.348316,
+       "latitude": 59.927346
+      },
+      {
+       "longitude": 30.330009,
+       "latitude": 59.920596
+      },
+      {
+       "longitude": 30.318429,
+       "latitude": 59.916334
+      },
+      {
+       "longitude": 30.318429,
+       "latitude": 59.916334
+      },
+      {
+       "longitude": 30.299687,
+       "latitude": 59.907166
+      },
+      {
+       "longitude": 30.299687,
+       "latitude": 59.907166
+      },
+      {
+       "longitude": 30.274904,
+       "latitude": 59.901105
+      },
+      {
+       "longitude": 30.261948,
+       "latitude": 59.879622
+      },
+      {
+       "longitude": 30.261948,
+       "latitude": 59.879622
+      },
+      {
+       "longitude": 30.261325,
+       "latitude": 59.867265
+      }
+     ]
+    },
+    {
+     "type": "transfer",
+     "time": 260,
+     "waitTime": 280,
+     "distance": 220.13180840819447,
+     "path": [
+      {
+       "longitude": 30.261325,
+       "latitude": 59.867265
+      },
+      {
+       "longitude": 30.26115417,
+       "latitude": 59.86728445
+      },
+      {
+       "longitude": 30.26115195206518,
+       "latitude": 59.86729063825105
+      },
+      {
+       "longitude": 30.261002700000002,
+       "latitude": 59.867277200000004
+      },
+      {
+       "longitude": 30.260987500000002,
+       "latitude": 59.8675653
+      },
+      {
+       "longitude": 30.2608342,
+       "latitude": 59.8676089
+      },
+      {
+       "longitude": 30.260781400000003,
+       "latitude": 59.867774700000005
+      },
+      {
+       "longitude": 30.260210200000003,
+       "latitude": 59.8677299
+      },
+      {
+       "longitude": 30.2601583,
+       "latitude": 59.86789640000001
+      },
+      {
+       "longitude": 30.259900400000003,
+       "latitude": 59.8679283
+      },
+      {
+       "longitude": 30.25979672962212,
+       "latitude": 59.86826596397903
+      },
+      {
+       "longitude": 30.259929,
+       "latitude": 59.868433
+      }
+     ]
+    },
+    {
+     "routeID": "1294",
+     "routeNumber": "200",
+     "type": "bus",
+     "time": 360,
+     "distance": 2630.4952240922007,
+     "stops": [
+      {
+       "stopID": "36558",
+       "stopName": "СТ. МЕТРО \"АВТОВО\"",
+       "stopLongitude": 30.259929,
+       "stopLatitude": 59.868433
+      },
+      {
+       "stopID": "14709",
+       "stopName": "ТРАМВАЙНЫЙ ПР.",
+       "stopLongitude": 30.252925,
+       "stopLatitude": 59.858663
+      },
+      {
+       "stopID": "14691",
+       "stopName": "СОЛОМАХИНСКИЙ ПРОЕЗД",
+       "stopLongitude": 30.242372,
+       "stopLatitude": 59.854014
+      },
+      {
+       "stopID": "1620",
+       "stopName": "КРОНШТАДТСКАЯ ПЛОЩАДЬ",
+       "stopLongitude": 30.234888,
+       "stopLatitude": 59.851086
+      }
+     ],
+     "path": [
+      {
+       "longitude": 30.259929,
+       "latitude": 59.868433
+      },
+      {
+       "longitude": 30.260997,
+       "latitude": 59.865487
+      },
+      {
+       "longitude": 30.261099,
+       "latitude": 59.864764
+      },
+      {
+       "longitude": 30.260757,
+       "latitude": 59.863526
+      },
+      {
+       "longitude": 30.259482,
+       "latitude": 59.862195
+      },
+      {
+       "longitude": 30.254387,
+       "latitude": 59.859326
+      },
+      {
+       "longitude": 30.252925,
+       "latitude": 59.858663
+      },
+      {
+       "longitude": 30.244276,
+       "latitude": 59.854677
+      },
+      {
+       "longitude": 30.242289,
+       "latitude": 59.853928
+      },
+      {
+       "longitude": 30.239418,
+       "latitude": 59.852874
+      },
+      {
+       "longitude": 30.237469,
+       "latitude": 59.852079
+      },
+      {
+       "longitude": 30.234888,
+       "latitude": 59.851086
+      }
+     ]
+    },
+    {
+     "type": "walk",
+     "time": 288,
+     "distance": 358.882,
+     "path": [
+      {
+       "longitude": 30.234888,
+       "latitude": 59.851086
+      },
+      {
+       "longitude": 30.234877367067984,
+       "latitude": 59.85109260299631
+      },
+      {
+       "longitude": 30.235157,
+       "latitude": 59.851178000000004
+      },
+      {
+       "longitude": 30.235208500000002,
+       "latitude": 59.85114660000001
+      },
+      {
+       "longitude": 30.235293000000002,
+       "latitude": 59.8510952
+      },
+      {
+       "longitude": 30.235367200000002,
+       "latitude": 59.851049700000004
+      },
+      {
+       "longitude": 30.235653,
+       "latitude": 59.851166
+      },
+      {
+       "longitude": 30.236449,
+       "latitude": 59.851167
+      },
+      {
+       "longitude": 30.2368783,
+       "latitude": 59.851192100000006
+      },
+      {
+       "longitude": 30.237519,
+       "latitude": 59.851234
+      },
+      {
+       "longitude": 30.239560200000003,
+       "latitude": 59.850029500000005
+      },
+      {
+       "longitude": 30.239767824915173,
+       "latitude": 59.84990349194963
+      }
+     ]
+    }
+   ],
+   "sumTime": 2831,
+   "startTime": "2026-12-08T10:20:37",
+   "endTime": "2026-12-08T11:07:48",
+   "sumDistance": 13394.724555273668,
+   "sumFare": 0,
+   "numTransfers": 1
+  },
+  {
+   "stages": [
+    {
+     "type": "walk",
+     "time": 362.189538232593,
+     "distance": 402.79600000000005,
+     "path": [
+      {
+       "longitude": 30.362314448961385,
+       "latitude": 59.9293837831115
+      },
+      {
+       "longitude": 30.361964800000003,
+       "latitude": 59.929360300000006
+      },
+      {
+       "longitude": 30.361133400000003,
+       "latitude": 59.929290400000006
+      },
+      {
+       "longitude": 30.360711600000002,
+       "latitude": 59.9296695
+      },
+      {
+       "longitude": 30.360407900000002,
+       "latitude": 59.929717700000005
+      },
+      {
+       "longitude": 30.359875300000002,
+       "latitude": 59.929802
+      },
+      {
+       "longitude": 30.360506,
+       "latitude": 59.930936
+      },
+      {
+       "longitude": 30.360476,
+       "latitude": 59.930991
+      },
+      {
+       "longitude": 30.360559700000003,
+       "latitude": 59.93116010000001
+      },
+      {
+       "longitude": 30.360682,
+       "latitude": 59.931281
+      },
+      {
+       "longitude": 30.360786,
+       "latitude": 59.931331
+      },
+      {
+       "longitude": 30.360856655809304,
+       "latitude": 59.93156619621805
+      }
+     ]
+    },
+    {
+     "type": "pathwaytransfer",
+     "time": 20.810461767407013,
+     "distance": 27.677914150651326,
+     "path": [
+      {
+       "longitude": 30.36085188,
+       "latitude": 59.93155715
+      },
+      {
+       "longitude": 30.36049783,
+       "latitude": 59.93158896
+      },
+      {
+       "longitude": 30.360443,
+       "latitude": 59.931526
+      }
+     ]
+    },
+    {
+     "routeID": "1",
+     "routeNumber": "1",
+     "type": "subway",
+     "time": 1260,
+     "distance": 9754.741608622622,
+     "stops": [
+      {
+       "stopID": "100111",
+       "stopName": "Пл. Восстания",
+       "stopLongitude": 30.360443,
+       "stopLatitude": 59.931526
+      },
+      {
+       "stopID": "100110",
+       "stopName": "Владимирская",
+       "stopLongitude": 30.348316,
+       "stopLatitude": 59.927346
+      },
+      {
+       "stopID": "100109",
+       "stopName": "Пушкинская",
+       "stopLongitude": 30.330009,
+       "stopLatitude": 59.920596
+      },
+      {
+       "stopID": "100209",
+       "stopName": "Технологический институт-1",
+       "stopLongitude": 30.318429,
+       "stopLatitude": 59.916334
+      },
+      {
+       "stopID": "100108",
+       "stopName": "Балтийская",
+       "stopLongitude": 30.299687,
+       "stopLatitude": 59.907166
+      },
+      {
+       "stopID": "100107",
+       "stopName": "Нарвская",
+       "stopLongitude": 30.274904,
+       "stopLatitude": 59.901105
+      },
+      {
+       "stopID": "100106",
+       "stopName": "Кировский завод",
+       "stopLongitude": 30.261948,
+       "stopLatitude": 59.879622
+      },
+      {
+       "stopID": "100105",
+       "stopName": "Автово",
+       "stopLongitude": 30.261325,
+       "stopLatitude": 59.867265
+      }
+     ],
+     "path": [
+      {
+       "longitude": 30.360443,
+       "latitude": 59.931526
+      },
+      {
+       "longitude": 30.348316,
+       "latitude": 59.927346
+      },
+      {
+       "longitude": 30.348316,
+       "latitude": 59.927346
+      },
+      {
+       "longitude": 30.330009,
+       "latitude": 59.920596
+      },
+      {
+       "longitude": 30.318429,
+       "latitude": 59.916334
+      },
+      {
+       "longitude": 30.318429,
+       "latitude": 59.916334
+      },
+      {
+       "longitude": 30.299687,
+       "latitude": 59.907166
+      },
+      {
+       "longitude": 30.299687,
+       "latitude": 59.907166
+      },
+      {
+       "longitude": 30.274904,
+       "latitude": 59.901105
+      },
+      {
+       "longitude": 30.261948,
+       "latitude": 59.879622
+      },
+      {
+       "longitude": 30.261948,
+       "latitude": 59.879622
+      },
+      {
+       "longitude": 30.261325,
+       "latitude": 59.867265
+      }
+     ]
+    },
+    {
+     "type": "transfer",
+     "time": 260,
+     "waitTime": 115,
+     "distance": 220.13180840819447,
+     "path": [
+      {
+       "longitude": 30.261325,
+       "latitude": 59.867265
+      },
+      {
+       "longitude": 30.26115417,
+       "latitude": 59.86728445
+      },
+      {
+       "longitude": 30.26115195206518,
+       "latitude": 59.86729063825105
+      },
+      {
+       "longitude": 30.261002700000002,
+       "latitude": 59.867277200000004
+      },
+      {
+       "longitude": 30.260987500000002,
+       "latitude": 59.8675653
+      },
+      {
+       "longitude": 30.2608342,
+       "latitude": 59.8676089
+      },
+      {
+       "longitude": 30.260781400000003,
+       "latitude": 59.867774700000005
+      },
+      {
+       "longitude": 30.260210200000003,
+       "latitude": 59.8677299
+      },
+      {
+       "longitude": 30.2601583,
+       "latitude": 59.86789640000001
+      },
+      {
+       "longitude": 30.259900400000003,
+       "latitude": 59.8679283
+      },
+      {
+       "longitude": 30.25979672962212,
+       "latitude": 59.86826596397903
+      },
+      {
+       "longitude": 30.259929,
+       "latitude": 59.868433
+      }
+     ]
+    },
+    {
+     "routeID": "1266",
+     "routeNumber": "210",
+     "type": "bus",
+     "time": 360,
+     "distance": 2613.9945531057797,
+     "stops": [
+      {
+       "stopID": "36558",
+       "stopName": "СТ. МЕТРО \"АВТОВО\"",
+       "stopLongitude": 30.259929,
+       "stopLatitude": 59.868433
+      },
+      {
+       "stopID": "14709",
+       "stopName": "ТРАМВАЙНЫЙ ПР.",
+       "stopLongitude": 30.252925,
+       "stopLatitude": 59.858663
+      },
+      {
+       "stopID": "14691",
+       "stopName": "СОЛОМАХИНСКИЙ ПРОЕЗД",
+       "stopLongitude": 30.242372,
+       "stopLatitude": 59.854014
+      },
+      {
+       "stopID": "1620",
+       "stopName": "КРОНШТАДТСКАЯ ПЛОЩАДЬ",
+       "stopLongitude": 30.234888,
+       "stopLatitude": 59.851086
+      }
+     ],
+     "path": [
+      {
+       "longitude": 30.259929,
+       "latitude": 59.868433
+      },
+      {
+       "longitude": 30.260997,
+       "latitude": 59.865487
+      },
+      {
+       "longitude": 30.261099,
+       "latitude": 59.864764
+      },
+      {
+       "longitude": 30.260757,
+       "latitude": 59.863526
+      },
+      {
+       "longitude": 30.259482,
+       "latitude": 59.862195
+      },
+      {
+       "longitude": 30.254387,
+       "latitude": 59.859326
+      },
+      {
+       "longitude": 30.252925,
+       "latitude": 59.858663
+      },
+      {
+       "longitude": 30.244276,
+       "latitude": 59.854677
+      },
+      {
+       "longitude": 30.242372,
+       "latitude": 59.854014
+      },
+      {
+       "longitude": 30.239418,
+       "latitude": 59.852874
+      },
+      {
+       "longitude": 30.237469,
+       "latitude": 59.852079
+      },
+      {
+       "longitude": 30.234888,
+       "latitude": 59.851086
+      }
+     ]
+    },
+    {
+     "type": "walk",
+     "time": 288,
+     "distance": 358.882,
+     "path": [
+      {
+       "longitude": 30.234888,
+       "latitude": 59.851086
+      },
+      {
+       "longitude": 30.234877367067984,
+       "latitude": 59.85109260299631
+      },
+      {
+       "longitude": 30.235157,
+       "latitude": 59.851178000000004
+      },
+      {
+       "longitude": 30.235208500000002,
+       "latitude": 59.85114660000001
+      },
+      {
+       "longitude": 30.235293000000002,
+       "latitude": 59.8510952
+      },
+      {
+       "longitude": 30.235367200000002,
+       "latitude": 59.851049700000004
+      },
+      {
+       "longitude": 30.235653,
+       "latitude": 59.851166
+      },
+      {
+       "longitude": 30.236449,
+       "latitude": 59.851167
+      },
+      {
+       "longitude": 30.2368783,
+       "latitude": 59.851192100000006
+      },
+      {
+       "longitude": 30.237519,
+       "latitude": 59.851234
+      },
+      {
+       "longitude": 30.239560200000003,
+       "latitude": 59.850029500000005
+      },
+      {
+       "longitude": 30.239767824915173,
+       "latitude": 59.84990349194963
+      }
+     ]
+    }
+   ],
+   "sumTime": 2666,
+   "startTime": "2026-12-08T10:24:22",
+   "endTime": "2026-12-08T11:08:48",
+   "sumDistance": 13378.223884287247,
+   "sumFare": 0,
+   "numTransfers": 1
+  },
+  {
+   "stages": [
+    {
+     "type": "walk",
+     "time": 362.189538232593,
+     "distance": 402.79600000000005,
+     "path": [
+      {
+       "longitude": 30.362314448961385,
+       "latitude": 59.9293837831115
+      },
+      {
+       "longitude": 30.361964800000003,
+       "latitude": 59.929360300000006
+      },
+      {
+       "longitude": 30.361133400000003,
+       "latitude": 59.929290400000006
+      },
+      {
+       "longitude": 30.360711600000002,
+       "latitude": 59.9296695
+      },
+      {
+       "longitude": 30.360407900000002,
+       "latitude": 59.929717700000005
+      },
+      {
+       "longitude": 30.359875300000002,
+       "latitude": 59.929802
+      },
+      {
+       "longitude": 30.360506,
+       "latitude": 59.930936
+      },
+      {
+       "longitude": 30.360476,
+       "latitude": 59.930991
+      },
+      {
+       "longitude": 30.360559700000003,
+       "latitude": 59.93116010000001
+      },
+      {
+       "longitude": 30.360682,
+       "latitude": 59.931281
+      },
+      {
+       "longitude": 30.360786,
+       "latitude": 59.931331
+      },
+      {
+       "longitude": 30.360856655809304,
+       "latitude": 59.93156619621805
+      }
+     ]
+    },
+    {
+     "type": "pathwaytransfer",
+     "time": 20.810461767407013,
+     "distance": 27.677914150651326,
+     "path": [
+      {
+       "longitude": 30.36085188,
+       "latitude": 59.93155715
+      },
+      {
+       "longitude": 30.36049783,
+       "latitude": 59.93158896
+      },
+      {
+       "longitude": 30.360443,
+       "latitude": 59.931526
+      }
+     ]
+    },
+    {
+     "routeID": "1",
+     "routeNumber": "1",
+     "type": "subway",
+     "time": 1260,
+     "distance": 9754.741608622622,
+     "stops": [
+      {
+       "stopID": "100111",
+       "stopName": "Пл. Восстания",
+       "stopLongitude": 30.360443,
+       "stopLatitude": 59.931526
+      },
+      {
+       "stopID": "100110",
+       "stopName": "Владимирская",
+       "stopLongitude": 30.348316,
+       "stopLatitude": 59.927346
+      },
+      {
+       "stopID": "100109",
+       "stopName": "Пушкинская",
+       "stopLongitude": 30.330009,
+       "stopLatitude": 59.920596
+      },
+      {
+       "stopID": "100209",
+       "stopName": "Технологический институт-1",
+       "stopLongitude": 30.318429,
+       "stopLatitude": 59.916334
+      },
+      {
+       "stopID": "100108",
+       "stopName": "Балтийская",
+       "stopLongitude": 30.299687,
+       "stopLatitude": 59.907166
+      },
+      {
+       "stopID": "100107",
+       "stopName": "Нарвская",
+       "stopLongitude": 30.274904,
+       "stopLatitude": 59.901105
+      },
+      {
+       "stopID": "100106",
+       "stopName": "Кировский завод",
+       "stopLongitude": 30.261948,
+       "stopLatitude": 59.879622
+      },
+      {
+       "stopID": "100105",
+       "stopName": "Автово",
+       "stopLongitude": 30.261325,
+       "stopLatitude": 59.867265
+      }
+     ],
+     "path": [
+      {
+       "longitude": 30.360443,
+       "latitude": 59.931526
+      },
+      {
+       "longitude": 30.348316,
+       "latitude": 59.927346
+      },
+      {
+       "longitude": 30.348316,
+       "latitude": 59.927346
+      },
+      {
+       "longitude": 30.330009,
+       "latitude": 59.920596
+      },
+      {
+       "longitude": 30.318429,
+       "latitude": 59.916334
+      },
+      {
+       "longitude": 30.318429,
+       "latitude": 59.916334
+      },
+      {
+       "longitude": 30.299687,
+       "latitude": 59.907166
+      },
+      {
+       "longitude": 30.299687,
+       "latitude": 59.907166
+      },
+      {
+       "longitude": 30.274904,
+       "latitude": 59.901105
+      },
+      {
+       "longitude": 30.261948,
+       "latitude": 59.879622
+      },
+      {
+       "longitude": 30.261948,
+       "latitude": 59.879622
+      },
+      {
+       "longitude": 30.261325,
+       "latitude": 59.867265
+      }
+     ]
+    },
+    {
+     "type": "transfer",
+     "time": 260,
+     "waitTime": 145,
+     "distance": 220.13180840819447,
+     "path": [
+      {
+       "longitude": 30.261325,
+       "latitude": 59.867265
+      },
+      {
+       "longitude": 30.26115417,
+       "latitude": 59.86728445
+      },
+      {
+       "longitude": 30.26115195206518,
+       "latitude": 59.86729063825105
+      },
+      {
+       "longitude": 30.261002700000002,
+       "latitude": 59.867277200000004
+      },
+      {
+       "longitude": 30.260987500000002,
+       "latitude": 59.8675653
+      },
+      {
+       "longitude": 30.2608342,
+       "latitude": 59.8676089
+      },
+      {
+       "longitude": 30.260781400000003,
+       "latitude": 59.867774700000005
+      },
+      {
+       "longitude": 30.260210200000003,
+       "latitude": 59.8677299
+      },
+      {
+       "longitude": 30.2601583,
+       "latitude": 59.86789640000001
+      },
+      {
+       "longitude": 30.259900400000003,
+       "latitude": 59.8679283
+      },
+      {
+       "longitude": 30.25979672962212,
+       "latitude": 59.86826596397903
+      },
+      {
+       "longitude": 30.259929,
+       "latitude": 59.868433
+      }
+     ]
+    },
+    {
+     "routeID": "1562",
+     "routeNumber": "108",
+     "type": "bus",
+     "time": 480,
+     "distance": 2620.992006854138,
+     "stops": [
+      {
+       "stopID": "36558",
+       "stopName": "СТ. МЕТРО \"АВТОВО\"",
+       "stopLongitude": 30.259929,
+       "stopLatitude": 59.868433
+      },
+      {
+       "stopID": "14709",
+       "stopName": "ТРАМВАЙНЫЙ ПР.",
+       "stopLongitude": 30.252925,
+       "stopLatitude": 59.858663
+      },
+      {
+       "stopID": "14691",
+       "stopName": "СОЛОМАХИНСКИЙ ПРОЕЗД",
+       "stopLongitude": 30.242372,
+       "stopLatitude": 59.854014
+      },
+      {
+       "stopID": "1620",
+       "stopName": "КРОНШТАДТСКАЯ ПЛОЩАДЬ",
+       "stopLongitude": 30.234888,
+       "stopLatitude": 59.851086
+      }
+     ],
+     "path": [
+      {
+       "longitude": 30.259929,
+       "latitude": 59.868433
+      },
+      {
+       "longitude": 30.260845,
+       "latitude": 59.866057
+      },
+      {
+       "longitude": 30.261075,
+       "latitude": 59.86512
+      },
+      {
+       "longitude": 30.261055,
+       "latitude": 59.864318
+      },
+      {
+       "longitude": 30.260618,
+       "latitude": 59.863315
+      },
+      {
+       "longitude": 30.259782,
+       "latitude": 59.862419
+      },
+      {
+       "longitude": 30.256662,
+       "latitude": 59.860529
+      },
+      {
+       "longitude": 30.25343,
+       "latitude": 59.85883
+      },
+      {
+       "longitude": 30.253024,
+       "latitude": 59.858612
+      },
+      {
+       "longitude": 30.243242,
+       "latitude": 59.854262
+      },
+      {
+       "longitude": 30.242432,
+       "latitude": 59.853954
+      },
+      {
+       "longitude": 30.234888,
+       "latitude": 59.851086
+      }
+     ]
+    },
+    {
+     "type": "walk",
+     "time": 288,
+     "distance": 358.882,
+     "path": [
+      {
+       "longitude": 30.234888,
+       "latitude": 59.851086
+      },
+      {
+       "longitude": 30.234877367067984,
+       "latitude": 59.85109260299631
+      },
+      {
+       "longitude": 30.235157,
+       "latitude": 59.851178000000004
+      },
+      {
+       "longitude": 30.235208500000002,
+       "latitude": 59.85114660000001
+      },
+      {
+       "longitude": 30.235293000000002,
+       "latitude": 59.8510952
+      },
+      {
+       "longitude": 30.235367200000002,
+       "latitude": 59.851049700000004
+      },
+      {
+       "longitude": 30.235653,
+       "latitude": 59.851166
+      },
+      {
+       "longitude": 30.236449,
+       "latitude": 59.851167
+      },
+      {
+       "longitude": 30.2368783,
+       "latitude": 59.851192100000006
+      },
+      {
+       "longitude": 30.237519,
+       "latitude": 59.851234
+      },
+      {
+       "longitude": 30.239560200000003,
+       "latitude": 59.850029500000005
+      },
+      {
+       "longitude": 30.239767824915173,
+       "latitude": 59.84990349194963
+      }
+     ]
+    }
+   ],
+   "sumTime": 2816,
+   "startTime": "2026-12-08T10:31:52",
+   "endTime": "2026-12-08T11:18:48",
+   "sumDistance": 13385.221338035604,
+   "sumFare": 0,
+   "numTransfers": 1
+  },
+  {
+   "stages": [
+    {
+     "type": "walk",
+     "time": 362.189538232593,
+     "distance": 402.79600000000005,
+     "path": [
+      {
+       "longitude": 30.362314448961385,
+       "latitude": 59.9293837831115
+      },
+      {
+       "longitude": 30.361964800000003,
+       "latitude": 59.929360300000006
+      },
+      {
+       "longitude": 30.361133400000003,
+       "latitude": 59.929290400000006
+      },
+      {
+       "longitude": 30.360711600000002,
+       "latitude": 59.9296695
+      },
+      {
+       "longitude": 30.360407900000002,
+       "latitude": 59.929717700000005
+      },
+      {
+       "longitude": 30.359875300000002,
+       "latitude": 59.929802
+      },
+      {
+       "longitude": 30.360506,
+       "latitude": 59.930936
+      },
+      {
+       "longitude": 30.360476,
+       "latitude": 59.930991
+      },
+      {
+       "longitude": 30.360559700000003,
+       "latitude": 59.93116010000001
+      },
+      {
+       "longitude": 30.360682,
+       "latitude": 59.931281
+      },
+      {
+       "longitude": 30.360786,
+       "latitude": 59.931331
+      },
+      {
+       "longitude": 30.360856655809304,
+       "latitude": 59.93156619621805
+      }
+     ]
+    },
+    {
+     "type": "pathwaytransfer",
+     "time": 20.810461767407013,
+     "distance": 27.677914150651326,
+     "path": [
+      {
+       "longitude": 30.36085188,
+       "latitude": 59.93155715
+      },
+      {
+       "longitude": 30.36049783,
+       "latitude": 59.93158896
+      },
+      {
+       "longitude": 30.360443,
+       "latitude": 59.931526
+      }
+     ]
+    },
+    {
+     "routeID": "1",
+     "routeNumber": "1",
+     "type": "subway",
+     "time": 900,
+     "distance": 5884.528945887685,
+     "stops": [
+      {
+       "stopID": "100111",
+       "stopName": "Пл. Восстания",
+       "stopLongitude": 30.360443,
+       "stopLatitude": 59.931526
+      },
+      {
+       "stopID": "100110",
+       "stopName": "Владимирская",
+       "stopLongitude": 30.348316,
+       "stopLatitude": 59.927346
+      },
+      {
+       "stopID": "100109",
+       "stopName": "Пушкинская",
+       "stopLongitude": 30.330009,
+       "stopLatitude": 59.920596
+      },
+      {
+       "stopID": "100209",
+       "stopName": "Технологический институт-1",
+       "stopLongitude": 30.318429,
+       "stopLatitude": 59.916334
+      },
+      {
+       "stopID": "100108",
+       "stopName": "Балтийская",
+       "stopLongitude": 30.299687,
+       "stopLatitude": 59.907166
+      },
+      {
+       "stopID": "100107",
+       "stopName": "Нарвская",
+       "stopLongitude": 30.274904,
+       "stopLatitude": 59.901105
+      }
+     ],
+     "path": [
+      {
+       "longitude": 30.360443,
+       "latitude": 59.931526
+      },
+      {
+       "longitude": 30.348316,
+       "latitude": 59.927346
+      },
+      {
+       "longitude": 30.348316,
+       "latitude": 59.927346
+      },
+      {
+       "longitude": 30.330009,
+       "latitude": 59.920596
+      },
+      {
+       "longitude": 30.330009,
+       "latitude": 59.920596
+      },
+      {
+       "longitude": 30.318429,
+       "latitude": 59.916334
+      },
+      {
+       "longitude": 30.318429,
+       "latitude": 59.916334
+      },
+      {
+       "longitude": 30.299687,
+       "latitude": 59.907166
+      },
+      {
+       "longitude": 30.299687,
+       "latitude": 59.907166
+      },
+      {
+       "longitude": 30.274904,
+       "latitude": 59.901105
+      }
+     ]
+    },
+    {
+     "type": "transfer",
+     "time": 79,
+     "waitTime": 86,
+     "distance": 69.42435716037949,
+     "path": [
+      {
+       "longitude": 30.274904,
+       "latitude": 59.901105
+      },
+      {
+       "longitude": 30.27495146,
+       "latitude": 59.90117656
+      },
+      {
+       "longitude": 30.27457058,
+       "latitude": 59.90110703
+      },
+      {
+       "longitude": 30.27456581830867,
+       "latitude": 59.90111288827305
+      },
+      {
+       "longitude": 30.274533100000003,
+       "latitude": 59.9011062
+      },
+      {
+       "longitude": 30.274486800000002,
+       "latitude": 59.901096800000005
+      },
+      {
+       "longitude": 30.2743901,
+       "latitude": 59.9010772
+      },
+      {
+       "longitude": 30.274576654250183,
+       "latitude": 59.90084472716509
+      },
+      {
+       "longitude": 30.274469,
+       "latitude": 59.900823
+      }
+     ]
+    },
+    {
+     "routeID": "1078",
+     "routeNumber": "20",
+     "type": "trolley",
+     "time": 1620,
+     "distance": 7392.365905972618,
+     "stops": [
+      {
+       "stopID": "15262",
+       "stopName": "Ст. метро \"Нарвская\"",
+       "stopLongitude": 30.274469,
+       "stopLatitude": 59.900823
+      },
+      {
+       "stopID": "15264",
+       "stopName": "Ст. метро \"Нарвская\"",
+       "stopLongitude": 30.273992,
+       "stopLatitude": 59.900099
+      },
+      {
+       "stopID": "36618",
+       "stopName": "Тракторная ул.",
+       "stopLongitude": 30.275839,
+       "stopLatitude": 59.89743
+      },
+      {
+       "stopID": "15266",
+       "stopName": "Администрация Кировского района",
+       "stopLongitude": 30.275072,
+       "stopLatitude": 59.894332
+      },
+      {
+       "stopID": "15269",
+       "stopName": "Ул. Трефолева",
+       "stopLongitude": 30.270905,
+       "stopLatitude": 59.889871
+      },
+      {
+       "stopID": "15273",
+       "stopName": "Огородный пер.",
+       "stopLongitude": 30.267716,
+       "stopLatitude": 59.886697
+      },
+      {
+       "stopID": "15276",
+       "stopName": "Ул. Возрождения",
+       "stopLongitude": 30.264068,
+       "stopLatitude": 59.883022
+      },
+      {
+       "stopID": "15279",
+       "stopName": "Ст. метро \"Кировский завод\"",
+       "stopLongitude": 30.260606,
+       "stopLatitude": 59.879631
+      },
+      {
+       "stopID": "15285",
+       "stopName": "Комсомольская пл.",
+       "stopLongitude": 30.25811,
+       "stopLatitude": 59.874993
+      },
+      {
+       "stopID": "15289",
+       "stopName": "Ул. Зайцева",
+       "stopLongitude": 30.259474,
+       "stopLatitude": 59.870376
+      },
+      {
+       "stopID": "15291",
+       "stopName": "Ст. метро \"Автово\"",
+       "stopLongitude": 30.259943,
+       "stopLatitude": 59.868559
+      },
+      {
+       "stopID": "34734",
+       "stopName": "Трамвайный пр.",
+       "stopLongitude": 30.254876,
+       "stopLatitude": 59.858057
+      },
+      {
+       "stopID": "15295",
+       "stopName": "Ул. Зины Портновой",
+       "stopLongitude": 30.25621,
+       "stopLatitude": 59.856167
+      },
+      {
+       "stopID": "16894",
+       "stopName": "Ул. Зины Портновой, угол Ленинского пр.",
+       "stopLongitude": 30.256115,
+       "stopLatitude": 59.851292
+      },
+      {
+       "stopID": "15299",
+       "stopName": "Ул. Подводника Кузьмина",
+       "stopLongitude": 30.255443,
+       "stopLatitude": 59.847339
+      },
+      {
+       "stopID": "15303",
+       "stopName": "Дачный пр.",
+       "stopLongitude": 30.250786,
+       "stopLatitude": 59.845264
+      }
+     ],
+     "path": [
+      {
+       "longitude": 30.274409,
+       "latitude": 59.900811
+      },
+      {
+       "longitude": 30.27269,
+       "latitude": 59.901638
+      },
+      {
+       "longitude": 30.275839,
+       "latitude": 59.89743
+      },
+      {
+       "longitude": 30.271696,
+       "latitude": 59.890519
+      },
+      {
+       "longitude": 30.26686,
+       "latitude": 59.885726
+      },
+      {
+       "longitude": 30.257936,
+       "latitude": 59.876966
+      },
+      {
+       "longitude": 30.257929,
+       "latitude": 59.875759
+      },
+      {
+       "longitude": 30.259638,
+       "latitude": 59.870222
+      },
+      {
+       "longitude": 30.260692,
+       "latitude": 59.863537
+      },
+      {
+       "longitude": 30.255847,
+       "latitude": 59.85764
+      },
+      {
+       "longitude": 30.256203,
+       "latitude": 59.851295
+      },
+      {
+       "longitude": 30.250862,
+       "latitude": 59.845215
+      }
+     ]
+    },
+    {
+     "type": "walk",
+     "time": 684,
+     "distance": 876.796,
+     "path": [
+      {
+       "longitude": 30.250786,
+       "latitude": 59.845264
+      },
+      {
+       "longitude": 30.250693000000002,
+       "latitude": 59.8452562
+      },
+      {
+       "longitude": 30.250286,
+       "latitude": 59.845138
+      },
+      {
+       "longitude": 30.2500117,
+       "latitude": 59.845173900000006
+      },
+      {
+       "longitude": 30.249378300000004,
+       "latitude": 59.8451863
+      },
+      {
+       "longitude": 30.2476497,
+       "latitude": 59.8459039
+      },
+      {
+       "longitude": 30.246187000000003,
+       "latitude": 59.846518100000004
+      },
+      {
+       "longitude": 30.245987000000003,
+       "latitude": 59.8464261
+      },
+      {
+       "longitude": 30.2458321,
+       "latitude": 59.8463549
+      },
+      {
+       "longitude": 30.244485700000002,
+       "latitude": 59.847063500000004
+      },
+      {
+       "longitude": 30.242771800000003,
+       "latitude": 59.8481001
+      },
+      {
+       "longitude": 30.239767824915173,
+       "latitude": 59.84990349194963
+      }
+     ]
+    }
+   ],
+   "sumTime": 3752,
+   "startTime": "2026-12-08T10:16:52",
+   "endTime": "2026-12-08T11:19:24",
+   "sumDistance": 14653.589123171334,
+   "sumFare": 0,
+   "numTransfers": 1
+  },
+  {
+   "stages": [
+    {
+     "type": "walk",
+     "time": 362.189538232593,
+     "distance": 402.79600000000005,
+     "path": [
+      {
+       "longitude": 30.362314448961385,
+       "latitude": 59.9293837831115
+      },
+      {
+       "longitude": 30.361964800000003,
+       "latitude": 59.929360300000006
+      },
+      {
+       "longitude": 30.361133400000003,
+       "latitude": 59.929290400000006
+      },
+      {
+       "longitude": 30.360711600000002,
+       "latitude": 59.9296695
+      },
+      {
+       "longitude": 30.360407900000002,
+       "latitude": 59.929717700000005
+      },
+      {
+       "longitude": 30.359875300000002,
+       "latitude": 59.929802
+      },
+      {
+       "longitude": 30.360506,
+       "latitude": 59.930936
+      },
+      {
+       "longitude": 30.360476,
+       "latitude": 59.930991
+      },
+      {
+       "longitude": 30.360559700000003,
+       "latitude": 59.93116010000001
+      },
+      {
+       "longitude": 30.360682,
+       "latitude": 59.931281
+      },
+      {
+       "longitude": 30.360786,
+       "latitude": 59.931331
+      },
+      {
+       "longitude": 30.360856655809304,
+       "latitude": 59.93156619621805
+      }
+     ]
+    },
+    {
+     "type": "pathwaytransfer",
+     "time": 20.810461767407013,
+     "distance": 27.677914150651326,
+     "path": [
+      {
+       "longitude": 30.36085188,
+       "latitude": 59.93155715
+      },
+      {
+       "longitude": 30.36049783,
+       "latitude": 59.93158896
+      },
+      {
+       "longitude": 30.360443,
+       "latitude": 59.931526
+      }
+     ]
+    },
+    {
+     "routeID": "1",
+     "routeNumber": "1",
+     "type": "subway",
+     "time": 900,
+     "distance": 5884.528945887685,
+     "stops": [
+      {
+       "stopID": "100111",
+       "stopName": "Пл. Восстания",
+       "stopLongitude": 30.360443,
+       "stopLatitude": 59.931526
+      },
+      {
+       "stopID": "100110",
+       "stopName": "Владимирская",
+       "stopLongitude": 30.348316,
+       "stopLatitude": 59.927346
+      },
+      {
+       "stopID": "100109",
+       "stopName": "Пушкинская",
+       "stopLongitude": 30.330009,
+       "stopLatitude": 59.920596
+      },
+      {
+       "stopID": "100209",
+       "stopName": "Технологический институт-1",
+       "stopLongitude": 30.318429,
+       "stopLatitude": 59.916334
+      },
+      {
+       "stopID": "100108",
+       "stopName": "Балтийская",
+       "stopLongitude": 30.299687,
+       "stopLatitude": 59.907166
+      },
+      {
+       "stopID": "100107",
+       "stopName": "Нарвская",
+       "stopLongitude": 30.274904,
+       "stopLatitude": 59.901105
+      }
+     ],
+     "path": [
+      {
+       "longitude": 30.360443,
+       "latitude": 59.931526
+      },
+      {
+       "longitude": 30.348316,
+       "latitude": 59.927346
+      },
+      {
+       "longitude": 30.348316,
+       "latitude": 59.927346
+      },
+      {
+       "longitude": 30.330009,
+       "latitude": 59.920596
+      },
+      {
+       "longitude": 30.330009,
+       "latitude": 59.920596
+      },
+      {
+       "longitude": 30.318429,
+       "latitude": 59.916334
+      },
+      {
+       "longitude": 30.318429,
+       "latitude": 59.916334
+      },
+      {
+       "longitude": 30.299687,
+       "latitude": 59.907166
+      },
+      {
+       "longitude": 30.299687,
+       "latitude": 59.907166
+      },
+      {
+       "longitude": 30.274904,
+       "latitude": 59.901105
+      }
+     ]
+    },
+    {
+     "type": "transfer",
+     "time": 79,
+     "waitTime": 86,
+     "distance": 69.42435716037949,
+     "path": [
+      {
+       "longitude": 30.274904,
+       "latitude": 59.901105
+      },
+      {
+       "longitude": 30.27495146,
+       "latitude": 59.90117656
+      },
+      {
+       "longitude": 30.27457058,
+       "latitude": 59.90110703
+      },
+      {
+       "longitude": 30.27456581830867,
+       "latitude": 59.90111288827305
+      },
+      {
+       "longitude": 30.274533100000003,
+       "latitude": 59.9011062
+      },
+      {
+       "longitude": 30.274486800000002,
+       "latitude": 59.901096800000005
+      },
+      {
+       "longitude": 30.2743901,
+       "latitude": 59.9010772
+      },
+      {
+       "longitude": 30.274576654250183,
+       "latitude": 59.90084472716509
+      },
+      {
+       "longitude": 30.274469,
+       "latitude": 59.900823
+      }
+     ]
+    },
+    {
+     "routeID": "1078",
+     "routeNumber": "20",
+     "type": "trolley",
+     "time": 1260,
+     "distance": 5739.21434120012,
+     "stops": [
+      {
+       "stopID": "15262",
+       "stopName": "Ст. метро \"Нарвская\"",
+       "stopLongitude": 30.274469,
+       "stopLatitude": 59.900823
+      },
+      {
+       "stopID": "15264",
+       "stopName": "Ст. метро \"Нарвская\"",
+       "stopLongitude": 30.273992,
+       "stopLatitude": 59.900099
+      },
+      {
+       "stopID": "36618",
+       "stopName": "Тракторная ул.",
+       "stopLongitude": 30.275839,
+       "stopLatitude": 59.89743
+      },
+      {
+       "stopID": "15266",
+       "stopName": "Администрация Кировского района",
+       "stopLongitude": 30.275072,
+       "stopLatitude": 59.894332
+      },
+      {
+       "stopID": "15269",
+       "stopName": "Ул. Трефолева",
+       "stopLongitude": 30.270905,
+       "stopLatitude": 59.889871
+      },
+      {
+       "stopID": "15273",
+       "stopName": "Огородный пер.",
+       "stopLongitude": 30.267716,
+       "stopLatitude": 59.886697
+      },
+      {
+       "stopID": "15276",
+       "stopName": "Ул. Возрождения",
+       "stopLongitude": 30.264068,
+       "stopLatitude": 59.883022
+      },
+      {
+       "stopID": "15279",
+       "stopName": "Ст. метро \"Кировский завод\"",
+       "stopLongitude": 30.260606,
+       "stopLatitude": 59.879631
+      },
+      {
+       "stopID": "15285",
+       "stopName": "Комсомольская пл.",
+       "stopLongitude": 30.25811,
+       "stopLatitude": 59.874993
+      },
+      {
+       "stopID": "15289",
+       "stopName": "Ул. Зайцева",
+       "stopLongitude": 30.259474,
+       "stopLatitude": 59.870376
+      },
+      {
+       "stopID": "15291",
+       "stopName": "Ст. метро \"Автово\"",
+       "stopLongitude": 30.259943,
+       "stopLatitude": 59.868559
+      },
+      {
+       "stopID": "34734",
+       "stopName": "Трамвайный пр.",
+       "stopLongitude": 30.254876,
+       "stopLatitude": 59.858057
+      }
+     ],
+     "path": [
+      {
+       "longitude": 30.274409,
+       "latitude": 59.900811
+      },
+      {
+       "longitude": 30.272841,
+       "latitude": 59.901773
+      },
+      {
+       "longitude": 30.274412,
+       "latitude": 59.89986
+      },
+      {
+       "longitude": 30.275338,
+       "latitude": 59.894829
+      },
+      {
+       "longitude": 30.271021,
+       "latitude": 59.889854
+      },
+      {
+       "longitude": 30.266522,
+       "latitude": 59.885369
+      },
+      {
+       "longitude": 30.258492,
+       "latitude": 59.87742
+      },
+      {
+       "longitude": 30.256562,
+       "latitude": 59.876217
+      },
+      {
+       "longitude": 30.258739,
+       "latitude": 59.873211
+      },
+      {
+       "longitude": 30.259943,
+       "latitude": 59.868559
+      },
+      {
+       "longitude": 30.260554,
+       "latitude": 59.863321
+      },
+      {
+       "longitude": 30.254876,
+       "latitude": 59.858057
+      }
+     ]
+    },
+    {
+     "type": "transfer",
+     "time": 107,
+     "waitTime": 73,
+     "distance": 143.534,
+     "path": [
+      {
+       "longitude": 30.254876,
+       "latitude": 59.858057
+      },
+      {
+       "longitude": 30.254765578823772,
+       "latitude": 59.85800164455351
+      },
+      {
+       "longitude": 30.254743400000002,
+       "latitude": 59.858012800000004
+      },
+      {
+       "longitude": 30.254633861405722,
+       "latitude": 59.85806637089777
+      },
+      {
+       "longitude": 30.253623700000002,
+       "latitude": 59.8585604
+      },
+      {
+       "longitude": 30.2534911,
+       "latitude": 59.85862410000001
+      },
+      {
+       "longitude": 30.2532676,
+       "latitude": 59.8587306
+      },
+      {
+       "longitude": 30.253207500000002,
+       "latitude": 59.8587605
+      },
+      {
+       "longitude": 30.253160800000003,
+       "latitude": 59.8587829
+      },
+      {
+       "longitude": 30.25303563910804,
+       "latitude": 59.858721682073785
+      },
+      {
+       "longitude": 30.25292045403186,
+       "latitude": 59.85866534345727
+      },
+      {
+       "longitude": 30.252925,
+       "latitude": 59.858663
+      }
+     ]
+    },
+    {
+     "routeID": "1335",
+     "routeNumber": "487",
+     "type": "bus",
+     "time": 120,
+     "distance": 1342.9419090340893,
+     "stops": [
+      {
+       "stopID": "14709",
+       "stopName": "ТРАМВАЙНЫЙ ПР.",
+       "stopLongitude": 30.252925,
+       "stopLatitude": 59.858663
+      },
+      {
+       "stopID": "14691",
+       "stopName": "СОЛОМАХИНСКИЙ ПРОЕЗД",
+       "stopLongitude": 30.242372,
+       "stopLatitude": 59.854014
+      },
+      {
+       "stopID": "1620",
+       "stopName": "КРОНШТАДТСКАЯ ПЛОЩАДЬ",
+       "stopLongitude": 30.234888,
+       "stopLatitude": 59.851086
+      }
+     ],
+     "path": [
+      {
+       "longitude": 30.252925,
+       "latitude": 59.858663
+      },
+      {
+       "longitude": 30.25284,
+       "latitude": 59.858529
+      },
+      {
+       "longitude": 30.244276,
+       "latitude": 59.854677
+      },
+      {
+       "longitude": 30.243546,
+       "latitude": 59.854387
+      },
+      {
+       "longitude": 30.242409,
+       "latitude": 59.853972
+      },
+      {
+       "longitude": 30.242396,
+       "latitude": 59.853968
+      },
+      {
+       "longitude": 30.239839,
+       "latitude": 59.853026
+      },
+      {
+       "longitude": 30.239066,
+       "latitude": 59.852737
+      },
+      {
+       "longitude": 30.23807,
+       "latitude": 59.852338
+      },
+      {
+       "longitude": 30.236692,
+       "latitude": 59.851761
+      },
+      {
+       "longitude": 30.234972,
+       "latitude": 59.851048
+      },
+      {
+       "longitude": 30.234951,
+       "latitude": 59.851046
+      }
+     ]
+    },
+    {
+     "type": "walk",
+     "time": 288,
+     "distance": 358.882,
+     "path": [
+      {
+       "longitude": 30.234888,
+       "latitude": 59.851086
+      },
+      {
+       "longitude": 30.234877367067984,
+       "latitude": 59.85109260299631
+      },
+      {
+       "longitude": 30.235157,
+       "latitude": 59.851178000000004
+      },
+      {
+       "longitude": 30.235208500000002,
+       "latitude": 59.85114660000001
+      },
+      {
+       "longitude": 30.235293000000002,
+       "latitude": 59.8510952
+      },
+      {
+       "longitude": 30.235367200000002,
+       "latitude": 59.851049700000004
+      },
+      {
+       "longitude": 30.235653,
+       "latitude": 59.851166
+      },
+      {
+       "longitude": 30.236449,
+       "latitude": 59.851167
+      },
+      {
+       "longitude": 30.2368783,
+       "latitude": 59.851192100000006
+      },
+      {
+       "longitude": 30.237519,
+       "latitude": 59.851234
+      },
+      {
+       "longitude": 30.239560200000003,
+       "latitude": 59.850029500000005
+      },
+      {
+       "longitude": 30.239767824915173,
+       "latitude": 59.84990349194963
+      }
+     ]
+    }
+   ],
+   "sumTime": 3296,
+   "startTime": "2026-12-08T10:31:52",
+   "endTime": "2026-12-08T11:26:48",
+   "sumDistance": 13968.999467432925,
+   "sumFare": 0,
+   "numTransfers": 2
+  }
+ ]
+}
