@@ -104,9 +104,11 @@ input[aria-invalid='true'] {
   transition: color 0.15s, border-color 0.15s, transform 0.15s;
 }
 
-.swap:hover {
-  color: var(--accent-text);
-  border-color: var(--accent-2);
+@media (hover: hover) {
+  .swap:hover {
+    color: var(--accent-text);
+    border-color: var(--accent-2);
+  }
 }
 
 .swap:active {
@@ -503,7 +505,7 @@ input[aria-invalid='true'] {
 }
 
 .leg.transit .leg-ico {
-  background: color-mix(in srgb, currentColor 12%, white);
+  background: color-mix(in srgb, currentColor 12%, var(--card));
 }
 
 .leg-body {

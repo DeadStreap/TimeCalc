@@ -31,6 +31,24 @@ describe('searchLocal', () => {
     expect(items[0].name).toBe('Аэропорт Пулково');
   });
 
+  it('находит вуз по короткому названию', () => {
+    const items = searchLocal('РГПУ Герцена');
+    expect(items[0].name).toBe('РГПУ им. А. И. Герцена');
+    expect(items[0].kind).toBe('uni');
+  });
+
+  it('ведёт СПбГУТ на Большевиков, а не на Мойку', () => {
+    const items = searchLocal('СПбГУТ');
+    expect(items[0].name).toBe('СПбГУТ (Большевиков, 22)');
+    expect(items[0].lat).toBeCloseTo(59.901814);
+    expect(items[0].lon).toBeCloseTo(30.491713);
+  });
+
+  it('находит вуз по полному названию', () => {
+    const items = searchLocal('университет телекоммуникаций');
+    expect(items[0].name).toBe('СПбГУТ (Большевиков, 22)');
+  });
+
   it('возвращает пусто на короткий запрос', () => {
     expect(searchLocal('')).toEqual([]);
   });

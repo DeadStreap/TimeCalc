@@ -60,9 +60,13 @@ export function searchLocal(query, limit = 4) {
   }
 
   for (const place of PLACES) {
-    const name = norm(place.name);
-    if (!name.includes(q)) continue;
-    const rank = name.startsWith(q) ? 0 : name.split(/[\s-]+/).some((w) => w.startsWith(q)) ? 1 : 2;
+    const searchable = norm([place.name, ...(place.aliases || [])].join(' '));
+    if (!searchable.includes(q)) continue;
+    const rank = searchable.startsWith(q)
+      ? 0
+      : searchable.split(/[\s-]+/).some((w) => w.startsWith(q))
+        ? 1
+        : 2;
     scored.push({
       rank: rank + 0.5,
       item: {
