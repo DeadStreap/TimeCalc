@@ -1,7 +1,14 @@
-// Официальные API доверяют только российскому корню, поэтому в браузере
-// ходим через свой прокси: функции в api/ на Vercel, proxy в vite.config.js.
-export const TRANSIT_API = '/api/transport';
-export const PLACIUM_API = '/api/placium/Address';
+// Официальный API отдаёт CORS `*`, поэтому в проде браузер ходит в него
+// напрямую. В dev - через Vite-прокси: обычные браузеры не доверяют
+// Russian Trusted CA, которым подписан портал.
+const DEV = import.meta.env.DEV;
+
+export const TRANSIT_API = DEV
+  ? '/api/transport'
+  : 'https://transport.orgp.spb.ru/transit-api-otp';
+export const PLACIUM_API = DEV
+  ? '/api/placium/Address'
+  : 'https://nts-admin.orgp.spb.ru/api/placium/Address';
 export const NOMINATIM_API = 'https://nominatim.openstreetmap.org/search';
 
 export const TRANSPORTS = ['bus', 'trolley', 'tram', 'subway'];

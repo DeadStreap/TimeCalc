@@ -8,8 +8,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "test": "vitest run",
-    "test:watch": "vitest",
-    "check:api": "node scripts/smoke-api.mjs"
+    "test:watch": "vitest"
   },
   "dependencies": {
     "leaflet": "^1.9.4"

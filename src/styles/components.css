@@ -654,7 +654,7 @@ input[aria-invalid='true'] {
   text-align: center;
 }
 
-.result-col.is-busy {
+#result.is-busy {
   opacity: 0.68;
   transition: opacity 0.2s;
 }
